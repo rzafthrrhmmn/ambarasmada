@@ -1,5 +1,5 @@
 <template>
-  <div ref="container" class="relative min-h-screen bg-hutan-800 font-sans text-krem-100 section-animate overflow-x-hidden">
+  <div ref="container" class="min-h-screen bg-hutan-800 font-sans text-krem-100 section-animate overflow-x-hidden flex flex-col">
     <!-- Particle Background -->
     <ParticleBackground
       :particle-count="isMobile ? 30 : 60"
@@ -21,7 +21,7 @@
     <!-- Skip Link -->
     <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 
-    <main id="main-content" class="relative mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 lg:pt-32 pb-24 sm:pb-28 lg:pb-32">
+    <main id="main-content" ref="scrollContainer" class="flex-1 overflow-y-auto mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 lg:pt-32 pb-24 sm:pb-28 lg:pb-32" style="-webkit-overflow-scrolling: touch;">
 
       <!-- ========== HERO — Informasi inti ambalan, CTA primer ========== -->
       <section id="hero" class="relative pt-12 sm:pt-20 pb-16 sm:pb-24 overflow-hidden scroll-mt-20" data-parallax-hero>
@@ -373,6 +373,7 @@ const props = defineProps({
 
 // Refs
 const container = ref(null);
+const scrollContainer = ref(null);
 const isMobile = ref(false);
 const isOnline = ref(typeof navigator !== 'undefined' ? navigator.onLine : true);
 const offlineBannerDismissed = ref(false);
@@ -539,10 +540,10 @@ function setMetaTags() {
 }
 
 function updateActiveSection() {
-  if (!container.value) return;
+  if (!scrollContainer.value) return;
   if (prefersReducedMotion.value) return;
 
-  const scrollY = window.scrollY;
+  const scrollY = scrollContainer.value.scrollTop;
   const viewMiddle = scrollY + window.innerHeight * 0.4;
   let current = '';
 
@@ -555,10 +556,10 @@ function updateActiveSection() {
 }
 
 function handleScroll() {
-  if (!container.value) return;
+  if (!scrollContainer.value) return;
   if (prefersReducedMotion.value) return;
 
-  const scrollY = window.scrollY;
+  const scrollY = scrollContainer.value.scrollTop;
   if (parallaxBg) parallaxBg.style.transform = `translateY(${scrollY * 0.2}px)`;
 
   updateActiveSection();
@@ -589,7 +590,6 @@ function setupIntersectionObserver() {
 onMounted(() => {
   setMetaTags();
   handleResize();
-  window.addEventListener('resize', handleResize);
   onlineHandler = () => { isOnline.value = true; };
   offlineHandler = () => { isOnline.value = false; };
   window.addEventListener('online', onlineHandler);
@@ -608,7 +608,8 @@ onMounted(() => {
   setupIntersectionObserver();
   parallaxBg = container.value?.querySelector('[data-parallax-bg]') ?? null;
   scrollHandler = handleScroll;
-  window.addEventListener('scroll', scrollHandler, { passive: true });
+  scrollContainer.value?.addEventListener('scroll', scrollHandler, { passive: true });
+  window.addEventListener('resize', handleResize, { passive: true });
   requestAnimationFrame(() => handleScroll());
 
   motionMediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -619,7 +620,7 @@ onMounted(() => {
 });
 
 onUnmounted(() => {
-  window.removeEventListener('scroll', scrollHandler);
+  scrollContainer.value?.removeEventListener('scroll', scrollHandler);
   window.removeEventListener('resize', handleResize);
   if (onlineHandler) window.removeEventListener('online', onlineHandler);
   if (offlineHandler) window.removeEventListener('offline', offlineHandler);
