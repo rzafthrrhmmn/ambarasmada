@@ -21,10 +21,10 @@
     <!-- Skip Link -->
     <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 
-    <main id="main-content" ref="scrollContainer" class="flex-1 overflow-y-auto mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 lg:pt-32 pb-24 sm:pb-28 lg:pb-32" style="-webkit-overflow-scrolling: touch;">
+    <main id="main-content" ref="scrollContainer" class="flex-1 overflow-y-auto mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-28 lg:pt-40 pb-24 sm:pb-28 lg:pb-32" style="-webkit-overflow-scrolling: touch;">
 
       <!-- ========== HERO — Informasi inti ambalan, CTA primer ========== -->
-      <section id="hero" class="relative pt-12 sm:pt-20 pb-16 sm:pb-24 overflow-hidden scroll-mt-20" data-parallax-hero>
+      <section id="hero" class="relative pt-12 sm:pt-24 pb-16 sm:pb-32 overflow-hidden scroll-mt-20" data-parallax-hero>
         <div class="mx-auto max-w-3xl text-center z-10 relative">
           <ScrollReveal animation="fade-up" :delay="50">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-daun-500/40 bg-hutan-800/60 backdrop-blur-sm mb-6 sm:mb-8">
@@ -34,23 +34,23 @@
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="150">
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-transparent mb-6 sm:mb-8 leading-[1.05]" aria-level="1">
+            <h1 class="text-5xl sm:text-6xl lg:text-8xl font-black tracking-tight text-transparent mb-6 sm:mb-10 leading-[1.02]" aria-level="1">
               <span class="guest-text-gradient block">{{ ambalanNama }}</span>
               <span class="relative inline-block guest-text-gradient-gold">Generasi Muda Berprestasi.</span>
             </h1>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="250">
-            <p class="mx-auto mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
+            <p class="mx-auto mt-4 sm:mt-8 max-w-2xl text-base sm:text-lg lg:text-xl leading-relaxed font-medium text-krem-300/90">
               Platform terpadu untuk anggota, pembina, pengurus, dan alumni Ambaran. Kelola SKU, presensi, kas, inventaris, dan kabar ambalan secara transparan dan efisien.
             </p>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="350">
-            <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+            <div class="mt-8 sm:mt-12 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
               <a
                 href="/daftar"
-                class="guest-focus-ring group relative isolate overflow-hidden rounded-[1.25rem] bg-gradient-to-r from-daun-400 via-emas-400 to-daun-400 px-6 sm:px-10 py-3.5 sm:py-4.5 text-sm sm:text-base font-black text-hutan-800 shadow-xl shadow-emas-400/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-emas-400/40 active:scale-95 w-full sm:w-auto before:absolute before:inset-0 before:bg-white before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
+                class="guest-focus-ring group relative isolate overflow-hidden rounded-[1.5rem] bg-gradient-to-r from-daun-400 via-emas-400 to-daun-400 px-8 sm:px-12 py-4 sm:py-5 text-base sm:text-lg font-black text-hutan-800 shadow-xl shadow-emas-400/30 transition-all duration-300 hover:scale-[1.03] hover:shadow-2xl hover:shadow-emas-400/50 active:scale-95 w-full sm:w-auto before:absolute before:inset-0 before:bg-white before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
               >
                 <span class="relative z-10 flex items-center gap-1.5">
                   Bergabung Sekarang
@@ -59,7 +59,7 @@
               </a>
               <a
                 href="/login"
-                class="guest-focus-ring rounded-[1.25rem] border-2 border-daun-500 bg-hutan-800/40 px-6 sm:px-10 py-3.5 sm:py-4.5 text-sm sm:text-base font-bold text-krem-300 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-emas-400 hover:bg-daun-500/20 hover:text-emas-400 hover:shadow-2xl hover:shadow-daun-500/20 active:scale-95 w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
+                class="guest-focus-ring rounded-[1.5rem] border-2 border-daun-500 bg-hutan-800/40 px-8 sm:px-12 py-4 sm:py-5 text-base sm:text-lg font-bold text-krem-300 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-emas-400 hover:bg-daun-500/20 hover:text-emas-400 hover:shadow-2xl hover:shadow-daun-500/30 active:scale-95 w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
               >
                 Masuk Portal
               </a>
@@ -68,87 +68,96 @@
 
           <!-- Info inti ambalan — gudep, pangkalan, tanggal berdiri -->
           <ScrollReveal animation="fade-up" :delay="450">
-            <div class="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center sm:text-left">
-              <div class="p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
+            <div class="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center sm:text-left">
+              <div class="p-5 sm:p-7 rounded-[1.75rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30 group hover:border-daun-500/40 transition-all duration-300">
+                <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 mx-auto sm:mx-0 mb-4 sm:mb-3 group-hover:bg-daun-500/30 transition-colors">
+                  <AppIcon name="badge" class="h-5 w-5" />
+                </div>
                 <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Nomor Gudep</span>
-                <span class="text-xl sm:text-2xl font-black text-krem-100 tabular-nums">{{ ambalanGudep }}</span>
+                <span class="text-2xl sm:text-3xl font-black text-krem-100 tabular-nums">{{ ambalanGudep }}</span>
               </div>
-              <div class="p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
+              <div class="p-5 sm:p-7 rounded-[1.75rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30 group hover:border-daun-500/40 transition-all duration-300">
+                <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 mx-auto sm:mx-0 mb-4 sm:mb-3 group-hover:bg-daun-500/30 transition-colors">
+                  <AppIcon name="map-pin" class="h-5 w-5" />
+                </div>
                 <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Pangkalan</span>
-                <span class="text-xl sm:text-2xl font-black text-krem-100 break-words">{{ ambalanPangkalan }}</span>
+                <span class="text-2xl sm:text-3xl font-black text-krem-100 break-words">{{ ambalanPangkalan }}</span>
               </div>
-              <div class="p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
+              <div class="p-5 sm:p-7 rounded-[1.75rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30 group hover:border-daun-500/40 transition-all duration-300">
+                <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 mx-auto sm:mx-0 mb-4 sm:mb-3 group-hover:bg-daun-500/30 transition-colors">
+                  <AppIcon name="calendar" class="h-5 w-5" />
+                </div>
                 <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Terdiri Sejak</span>
-                <span class="text-xl sm:text-2xl font-black text-krem-100 tabular-nums">{{ ambalanTanggalBerdiri }}</span>
+                <span class="text-2xl sm:text-3xl font-black text-krem-100 tabular-nums">{{ ambalanTanggalBerdiri }}</span>
               </div>
             </div>
           </ScrollReveal>
 
           <!-- Decorative hero glow -->
-          <div class="absolute top-0 left-1/2 -translate-x-1/2 h-[500px] w-[500px] rounded-full bg-daun-400/10 blur-[100px] -z-10" aria-hidden="true"></div>
-          <div class="absolute bottom-10 right-10 h-[350px] w-[350px] rounded-full bg-emas-400/10 blur-[100px] -z-10" aria-hidden="true"></div>
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 h-[600px] w-[600px] rounded-full bg-daun-400/10 blur-[120px] -z-10" aria-hidden="true"></div>
+          <div class="absolute bottom-10 right-10 h-[400px] w-[400px] rounded-full bg-emas-400/10 blur-[120px] -z-10" aria-hidden="true"></div>
         </div>
       </section>
 
       <!-- ========== PROFIL AMBALAN — Nama, gudep, pangkalan, tanggal berdiri, alamat ========== -->
-      <section id="profil" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Profil ambalan">
+      <section id="profil" class="py-16 sm:py-24 lg:py-36 scroll-mt-20" aria-label="Profil ambalan">
         <div class="mx-auto max-w-6xl">
-          <div class="mb-8 sm:mb-12 text-center">
+          <div class="mb-8 sm:mb-16 text-center">
             <ScrollReveal animation="fade-up">
-              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-5 guest-text-gradient">Profil Ambalan</h2>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-6 guest-text-gradient">Profil Ambalan</h2>
             </ScrollReveal>
           </div>
 
-          <div class="grid gap-8 sm:gap-12 lg:gap-24 md:grid-cols-2 items-start">
+          <div class="grid gap-10 sm:gap-16 lg:gap-24 md:grid-cols-2 items-start">
             <!-- Kartu informasi inti -->
-            <div class="space-y-6 sm:space-y-8">
+            <div class="space-y-8 sm:space-y-12">
               <ScrollReveal animation="fade-left" :delay="50">
-                <div class="p-6 sm:p-8 rounded-[2rem] border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/10">
-                  <div class="flex items-center gap-3 sm:gap-4 mb-6">
-                    <div class="h-12 w-12 rounded-xl bg-gradient-to-br from-daun-400 to-emas-400 flex items-center justify-center shadow-lg shadow-daun-500/20">
-                      <AppIcon name="info" class="h-6 w-6 text-hutan-800" />
+                <div class="p-6 sm:p-10 rounded-[2.5rem] border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/15 group hover:shadow-daun-500/20 transition-all duration-300">
+                  <div class="flex items-center gap-4 sm:gap-5 mb-8">
+                    <div class="h-14 w-14 rounded-2xl bg-gradient-to-br from-daun-400 to-emas-400 flex items-center justify-center shadow-lg shadow-daun-500/25">
+                      <AppIcon name="info" class="h-7 w-7 text-hutan-800" />
                     </div>
                     <h3 class="text-2xl sm:text-3xl font-extrabold text-krem-100 tracking-tight">Informasi Intis</h3>
                   </div>
 
-                  <div class="space-y-4 sm:space-y-6">
-                    <div class="flex items-start gap-4">
-                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
-                        <AppIcon name="map-pin" class="h-4 w-4" />
+                  <div class="space-y-6 sm:space-y-8">
+                    <div class="flex items-start gap-5">
+                      <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0 group-hover:scale-110 transition-transform">
+                        <AppIcon name="map-pin" class="h-5 w-5" />
                       </div>
                       <div>
-                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Pangkalan</p>
-                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 break-words">{{ ambalanPangkalan }}</p>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Pangkalan</p>
+                        <p class="text-xl sm:text-2xl font-extrabold text-krem-100 break-words">{{ ambalanPangkalan }}</p>
                       </div>
                     </div>
 
-                    <div class="flex items-start gap-4">
-                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
-                        <AppIcon name="badge" class="h-4 w-4" />
+                    <div class="flex items-start gap-5">
+                      <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0 group-hover:scale-110 transition-transform">
+                        <AppIcon name="badge" class="h-5 w-5" />
                       </div>
                       <div>
-                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Nomor Gudep</p>
-                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 tabular-nums">{{ ambalanGudep }}</p>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Nomor Gudep</p>
+                        <p class="text-xl sm:text-2xl font-extrabold text-krem-100 tabular-nums">{{ ambalanGudep }}</p>
                       </div>
                     </div>
 
-                    <div class="flex items-start gap-4">
-                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
-                        <AppIcon name="calendar" class="h-4 w-4" />
+                    <div class="flex items-start gap-5">
+                      <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0 group-hover:scale-110 transition-transform">
+                        <AppIcon name="calendar" class="h-5 w-5" />
                       </div>
                       <div>
-                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Tanggal Berdiri</p>
-                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 tabular-nums">{{ ambalanTanggalBerdiri }}</p>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Tanggal Berdiri</p>
+                        <p class="text-xl sm:text-2xl font-extrabold text-krem-100 tabular-nums">{{ ambalanTanggalBerdiri }}</p>
                       </div>
                     </div>
 
-                    <div class="flex items-start gap-4">
-                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
-                        <AppIcon name="location" class="h-4 w-4" />
+                    <div class="flex items-start gap-5">
+                      <div class="h-10 w-10 rounded-xl bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0 group-hover:scale-110 transition-transform">
+                        <AppIcon name="location" class="h-5 w-5" />
                       </div>
                       <div>
-                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Lokasi / Alamat</p>
-                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 break-words">{{ ambalanAlamat || '-' }}</p>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Lokasi / Alamat</p>
+                        <p class="text-xl sm:text-2xl font-extrabold text-krem-100 break-words">{{ ambalanAlamat || '-' }}</p>
                       </div>
                     </div>
                   </div>
@@ -157,8 +166,8 @@
 
               <!-- Deskripsi singkat -->
               <ScrollReveal animation="fade-left" :delay="150">
-                <div class="p-6 sm:p-8 rounded-[2rem] border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/10">
-                  <h4 class="text-lg sm:text-xl font-extrabold text-krem-100 mb-4 sm:mb-6">Tentang {{ ambalanNama }}</h4>
+                <div class="p-6 sm:p-10 rounded-[2.5rem] border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/15">
+                  <h4 class="text-lg sm:text-xl font-extrabold text-krem-100 mb-4 sm:mb-8">Tentang {{ ambalanNama }}</h4>
                   <p class="text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
                     {{ ambalanProfile || 'Ambalan ' + ambalanNama + ' adalah wadah pengembangan kepemudaan dan kepramaraan di ' + ambalanPangkalan + '. Dirikan jiwa kebersamaan, disiplin, dan prestasi bagi setiap anggotanya.' }}
                   </p>
@@ -167,34 +176,34 @@
             </div>
 
             <!-- Sambutan pembina -->
-            <div class="relative rounded-[2rem] overflow-hidden border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/10">
-              <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=1600')] bg-cover bg-center bg-no-repeat opacity-35 blend-mode-multiply" aria-hidden="true"></div>
+            <div class="relative rounded-[2.5rem] overflow-hidden border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/15 group">
+              <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=1600')] bg-cover bg-center bg-no-repeat opacity-30 blend-mode-multiply group-hover:scale-105 transition-transform duration-700" aria-hidden="true"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-hutan-800 via-hutan-800/70 to-transparent" aria-hidden="true"></div>
-              <div class="relative p-6 sm:p-10 lg:p-16 text-center z-10">
+              <div class="relative p-8 sm:p-12 lg:p-20 text-center z-10">
                 <ScrollReveal animation="fade-up">
-                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-daun-500/40 bg-daun-500/12 mb-6 inline-block">
-                    <AppIcon name="profile" class="h-4 w-4 text-emas-400" />
+                  <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-daun-500/40 bg-daun-500/12 mb-8 inline-block">
+                    <AppIcon name="profile" class="h-5 w-5 text-emas-400" />
                     <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-daun-400">Sambutan Pembina</span>
                   </div>
                 </ScrollReveal>
 
                 <ScrollReveal animation="fade-up" :delay="100">
-                  <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-4 sm:mb-6 guest-text-gradient">
+                  <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-4 sm:mb-8 guest-text-gradient">
                     Sambutan dari Pembina {{ ambalanNama }}
                   </h2>
                 </ScrollReveal>
 
                 <ScrollReveal animation="fade-up" :delay="200">
-                  <p class="mx-auto mt-2 sm:mt-4 max-w-2xl text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
+                  <p class="mx-auto mt-2 sm:mt-6 max-w-2xl text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
                     {{ sambutanPembina || defaultSambutan }}
                   </p>
                 </ScrollReveal>
 
                 <ScrollReveal animation="fade-up" :delay="300">
-                  <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mt-8 sm:mt-10">
+                  <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mt-10 sm:mt-14">
                     <button
                       type="button"
-                      class="guest-focus-ring group relative isolate overflow-hidden rounded-[1.25rem] bg-gradient-to-r from-daun-400 via-emas-400 to-daun-400 px-6 sm:px-10 py-3.5 sm:py-4.5 text-sm sm:text-base font-black text-hutan-800 shadow-xl shadow-emas-400/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-emas-400/40 active:scale-95 w-full sm:w-auto before:absolute before:inset-0 before:bg-white before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
+                      class="guest-focus-ring group relative isolate overflow-hidden rounded-[1.5rem] bg-gradient-to-r from-daun-400 via-emas-400 to-daun-400 px-8 sm:px-14 py-4 sm:py-5 text-base sm:text-lg font-black text-hutan-800 shadow-xl shadow-emas-400/30 transition-all duration-300 hover:scale-[1.03] hover:shadow-2xl hover:shadow-emas-400/50 active:scale-95 w-full sm:w-auto before:absolute before:inset-0 before:bg-white before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
                       @click="navigateTo('/daftar')"
                     >
                       <span class="relative z-10 flex items-center gap-1.5">
@@ -204,7 +213,7 @@
                     </button>
                     <button
                       type="button"
-                      class="guest-focus-ring rounded-[1.25rem] border-2 border-daun-500/50 bg-hutan-800/30 px-6 sm:px-10 py-3.5 sm:py-4.5 text-sm sm:text-base font-bold text-krem-300 backdrop-blur-sm transition-all duration-300 hover:border-daun-500 hover:bg-daun-500/20 hover:text-emas-400 hover:-translate-y-1 active:scale-95 w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
+                      class="guest-focus-ring rounded-[1.5rem] border-2 border-daun-500/50 bg-hutan-800/40 px-8 sm:px-14 py-4 sm:py-5 text-base sm:text-lg font-bold text-krem-300 backdrop-blur-sm transition-all duration-300 hover:border-daun-500 hover:bg-daun-500/20 hover:text-emas-400 hover:-translate-y-1 active:scale-95 w-full sm:w-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
                       @click="navigateTo('/login')"
                     >
                       Masuk Portal
@@ -218,15 +227,15 @@
       </section>
 
       <!-- ========== STATISTIK — Data asli ========== -->
-      <section id="statistik" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Statistik ambalan">
+      <section id="statistik" class="py-16 sm:py-24 lg:py-36 scroll-mt-20" aria-label="Statistik ambalan">
         <div class="mx-auto max-w-5xl">
-          <div class="mb-8 sm:mb-12 text-center">
+          <div class="mb-8 sm:mb-16 text-center">
             <ScrollReveal animation="fade-up">
-              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-5 guest-text-gradient">Statistik Ambalan</h2>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-6 guest-text-gradient">Statistik Ambalan</h2>
             </ScrollReveal>
           </div>
 
-          <div class="grid gap-6 sm:gap-8 lg:gap-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="grid gap-8 sm:gap-10 lg:gap-12 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
             <StatsSection :stats-items="statsItems" :enable-repeat-animation="false" />
           </div>
         </div>
@@ -247,22 +256,25 @@
             </ScrollReveal>
           </div>
 
-          <FeaturesSection :features="features" @feature-click="handleFeatureClick" section-id="fitur" :show-header="false" />
+          <FeaturesSection :features="features" @feature-click="handleFeatureClick" section-id="fitur" :show-header="false" :asymmetrical="true" />
         </div>
       </section>
 
       <!-- ========== GALERI ========== -->
-      <section id="galeri" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Galeri kegiatan">
+      <section id="galeri" class="py-16 sm:py-24 lg:py-36 scroll-mt-20" aria-label="Galeri kegiatan">
         <div class="mx-auto max-w-6xl">
-          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 sm:gap-6 mb-8 sm:mb-12">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 sm:gap-6 mb-10 sm:mb-16">
             <div>
               <ScrollReveal animation="fade-up">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-5 guest-text-gradient">Dokumentasi Kegiatan</h2>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-6 guest-text-gradient">Dokumentasi Kegiatan</h2>
               </ScrollReveal>
             </div>
             <div class="text-right sm:text-left">
               <ScrollReveal animation="fade-up" :delay="100">
-                <a href="/galeri" class="text-sm sm:text-base font-bold text-emas-400 hover:text-daun-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400 rounded">Lihat Semua →</a>
+                <a href="/galeri" class="text-sm sm:text-base font-bold text-emas-400 hover:text-daun-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400 rounded group flex items-center gap-1">
+                  Lihat Semua
+                  <span class="transition-transform group-hover:translate-x-1">→</span>
+                </a>
               </ScrollReveal>
             </div>
           </div>
@@ -272,11 +284,11 @@
       </section>
 
       <!-- ========== PENGUMUMAN ========== -->
-      <section id="pengumuman" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Pengumuman terbaru">
+      <section id="pengumuman" class="py-16 sm:py-24 lg:py-36 scroll-mt-20" aria-label="Pengumuman terbaru">
         <div class="mx-auto max-w-6xl">
-          <div class="mb-8 sm:mb-12 text-center">
+          <div class="mb-8 sm:mb-16 text-center">
             <ScrollReveal animation="fade-up">
-              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-5 guest-text-gradient">Pengumuman Terbaru</h2>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-6 guest-text-gradient">Pengumuman Terbaru</h2>
             </ScrollReveal>
           </div>
 
@@ -285,35 +297,39 @@
       </section>
 
       <!-- ========== CTA ========== -->
-      <section id="cta" class="py-20 sm:py-24 lg:py-32 relative overflow-hidden scroll-mt-20" aria-label="Akses cepat">
-        <div class="relative mx-auto max-w-4xl rounded-[1.75rem] overflow-hidden border border-daun-500/40 shadow-2xl shadow-daun-500/20 p-6 sm:p-10 lg:p-16 text-center z-10">
+      <section id="cta" class="py-24 sm:py-32 lg:py-40 relative overflow-hidden scroll-mt-20" aria-label="Akses cepat">
+        <div class="relative mx-auto max-w-4xl rounded-[2.5rem] overflow-hidden border border-daun-500/40 shadow-2xl shadow-daun-500/20 p-8 sm:p-12 lg:p-20 text-center z-10 group">
+          <!-- CTA background accent -->
+          <div class="absolute top-0 right-0 h-32 w-32 rounded-full bg-daun-400/10 blur-[100px] -z-10 group-hover:bg-daun-400/20 transition-all duration-700" aria-hidden="true"></div>
+          <div class="absolute bottom-0 left-0 h-32 w-32 rounded-full bg-emas-400/10 blur-[100px] -z-10 group-hover:bg-emas-400/20 transition-all duration-700" aria-hidden="true"></div>
+
           <ScrollReveal animation="fade-up">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-daun-500/40 bg-hutan-800/40 px-4 py-1.5 text-[10px] sm:text-xs font-black text-daun-400 inline-block mb-4 sm:mb-6 backdrop-blur-sm">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-daun-500/40 bg-hutan-800/40 px-4 py-1.5 text-[10px] sm:text-xs font-black text-daun-400 inline-block mb-6 sm:mb-8 backdrop-blur-sm">
               <AppIcon name="sparkles" class="h-4 w-4 text-emas-400" />
               <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-daun-400">Siap Bergabung?</span>
             </div>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="100">
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-4 sm:mb-6 guest-text-gradient">Wujudkan Prestasimu bersama {{ ambalanNama }}</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-4 sm:mb-8 guest-text-gradient">Wujudkan Prestasimu bersama {{ ambalanNama }}</h2>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="200">
-            <p class="mx-auto mt-2 sm:mt-4 max-w-xl text-base sm:text-lg leading-relaxed font-medium text-krem-300/90 mb-8 sm:mb-10">
+            <p class="mx-auto mt-2 sm:mt-6 max-w-xl text-base sm:text-lg leading-relaxed font-medium text-krem-300/90 mb-8 sm:mb-12">
               Jadilah bagian dari generasi muda yang berakhlak, berdisiplin, dan siap berjasa.
             </p>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="300">
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
               <button
                 type="button"
-                class="guest-focus-ring group relative isolate overflow-hidden rounded-[1.25rem] bg-gradient-to-r from-daun-400 via-emas-400 to-daun-400 px-8 sm:px-14 py-4 sm:py-5 text-base sm:text-lg font-black text-hutan-800 shadow-2xl shadow-emas-400/30 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-emas-400/40 active:scale-95 w-full sm:w-auto before:absolute before:inset-0 before:bg-white before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
+                class="guest-focus-ring group relative isolate overflow-hidden rounded-[1.5rem] bg-gradient-to-r from-daun-400 via-emas-400 to-daun-400 px-10 sm:px-16 py-5 sm:py-6 text-base sm:text-lg font-black text-hutan-800 shadow-xl shadow-emas-400/30 transition-all duration-300 hover:scale-[1.03] hover:shadow-2xl hover:shadow-emas-400/50 active:scale-95 w-full sm:w-auto before:absolute before:inset-0 before:bg-white before:opacity-0 before:transition-opacity before:duration-300 hover:before:opacity-25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400"
                 @click="navigateTo('/daftar')"
               >
-                <span class="relative z-10 flex items-center gap-1.5">
+                <span class="relative z-10 flex items-center gap-2">
                   Daftar Sekarang
-                  <AppIcon name="arrow-right" class="h-4 sm:h-5 w-4 sm:w-5 transition group-hover:translate-x-1" />
+                  <AppIcon name="arrow-right" class="h-5 w-5 sm:h-6 sm:w-6 transition group-hover:translate-x-1" />
                 </span>
               </button>
             </div>
@@ -659,4 +675,27 @@ onUnmounted(() => {
 .guest-noise-overlay {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.15'/%3E%3E/svg%3E");
 }
+
+/* Scrollable body container — hide scrollbar but keep scrollable */
+#main-content {
+  scrollbar-width: none;
+}
+#main-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* Mobile: tighter reveal timing */
+@media (max-width: 639px) {
+  .section-animate > * {
+    animation-delay: 0.05s !important;
+  }
+}
+
+/* Desktop: larger section padding */
+@media (min-width: 1024px) {
+  #main-content {
+    padding-top: 5rem;
+    padding-bottom: 8rem;
+  }
+  }
 </style>

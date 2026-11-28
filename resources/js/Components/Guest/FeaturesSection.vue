@@ -18,7 +18,7 @@
       </ScrollReveal>
     </div>
 
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-4 sm:gap-6 lg:gap-8 sm:grid-cols-2 lg:grid-cols-3">
       <ScrollReveal
         v-for="(feature, idx) in features"
         :key="`feature-${feature.title}`"
@@ -36,6 +36,7 @@
           focus-visible:outline-none
           focus-visible:ring-2
           focus-visible:ring-emas-400
+          :class="asymmetrical && idx === 0 ? 'lg:col-span-3' : ''"
         >
           <div class="absolute inset-0 rounded-3xl bg-gradient-to-br from-daun-400/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 pointer-events-none" aria-hidden="true"></div>
           <div class="relative flex items-start gap-5">
@@ -62,6 +63,7 @@ const props = defineProps({
   features: { type: Array, default: () => [] },
   sectionId: { type: String, default: '' },
   showHeader: { type: Boolean, default: true },
+  asymmetrical: { type: Boolean, default: false },
 });
 
 const emit = defineEmits(['feature-click']);
