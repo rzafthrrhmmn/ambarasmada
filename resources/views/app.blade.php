@@ -240,32 +240,6 @@
 
     @inertia
 
-    @if($isGuest)
-    <!-- Guest Footer (outside #app, truly fixed — never scrolls) -->
-    <footer id="guest-footer" class="fixed bottom-0 left-0 right-0 z-40 w-full bg-hutan-800 border-t border-daun-500/20">
-        <div class="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-8 pb-4">
-            <div class="flex flex-col items-center justify-center gap-6 text-center">
-                <div class="flex items-center gap-3">
-                    <div class="flex h-12 w-12 items-center justify-center rounded-xl overflow-hidden border-2 border-daun-500/40 bg-hutan-800 text-emas-400">
-                        <img src="{{ $ambalanLogo }}" alt="Logo Ambalan" class="h-8 w-8 object-contain" width="64" height="64" loading="eager" />
-                    </div>
-                    <span class="text-base font-bold text-krem-300">{{ $ambalanNama }}</span>
-                </div>
-
-                <nav class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-lumut-400">
-                    <a href="/privacy" class="transition hover:text-emas-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400 rounded">Kebijakan Privasi</a>
-                    <span class="h-3 w-px bg-daun-500/30" aria-hidden="true"></span>
-                    <a href="mailto:admin@sman2maros.sch.id" class="transition hover:text-emas-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emas-400 rounded">Hubungi Admin</a>
-                </nav>
-
-                <p class="text-xs font-medium text-lumut-400">
-                    &copy; {{ date('Y') }} {{ $ambalanNama }} &middot; Dibangun dengan kebanggaan.
-                </p>
-            </div>
-        </div>
-    </footer>
-    @endif
-
     <noscript>
         <div style="
             position: fixed;

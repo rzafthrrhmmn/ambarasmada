@@ -322,6 +322,9 @@
       </section>
     </main>
 
+    <!-- Guest Footer — inside #app -->
+    <GuestFooter :ambalan-nama="ambalanNama" :logo-url="logoUrl" />
+
     <!-- Newsletter -->
     <NewsletterSection :initial-email="newsletterEmail" @subscribe="handleNewsletterSubscribe" />
 
@@ -351,6 +354,7 @@ import GallerySection from '@/Components/Guest/GallerySection.vue';
 import AnnouncementsSection from '@/Components/Guest/AnnouncementsSection.vue';
 import GuestBottomNav from '@/Components/Guest/GuestBottomNav.vue';
 import NewsletterSection from '@/Components/Guest/NewsletterSection.vue';
+import GuestFooter from '@/Components/Guest/GuestFooter.vue';
 
 // Shared Components
 import AppIcon from '@/Components/AppIcon.vue';
