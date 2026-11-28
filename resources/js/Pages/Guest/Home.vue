@@ -11,7 +11,7 @@
       class="absolute inset-0"
     />
 
-    <!-- Decorative Background Blobs — opacity rendah, dinonaktifkan reduced-motion -->
+    <!-- Decorative Background Blobs -->
     <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
       <div class="absolute -top-24 -left-24 h-[500px] w-[500px] max-w-[85vw] rounded-full bg-gradient-to-br from-daun-400/10 via-daun-400/5 to-transparent blur-[120px] will-change-transform" data-parallax-bg></div>
       <div class="absolute -bottom-24 -right-24 h-[400px] w-[400px] max-w-[85vw] rounded-full bg-gradient-to-br from-emas-400/10 via-emas-400/5 to-transparent blur-[100px] will-change-transform"></div>
@@ -22,26 +22,27 @@
     <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 
     <main id="main-content" class="relative mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-24 lg:pt-32 pb-24 sm:pb-28 lg:pb-32">
-      <!-- ========== HERO SECTION — Asimetris, stat badge tersemat ========== -->
+
+      <!-- ========== HERO — Informasi inti ambalan, CTA primer ========== -->
       <section id="hero" class="relative pt-12 sm:pt-20 pb-16 sm:pb-24 overflow-hidden scroll-mt-20" data-parallax-hero>
         <div class="mx-auto max-w-3xl text-center z-10 relative">
           <ScrollReveal animation="fade-up" :delay="50">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-daun-500/40 bg-hutan-800/60 backdrop-blur-sm mb-6 sm:mb-8">
               <AppIcon name="sparkles" class="h-4 w-4 text-emas-400" />
-              <span class="text-xs sm:text-sm font-black uppercase tracking-wider text-daun-400">Ekosistem Digital Kepramaraan Penegak</span>
+              <span class="text-xs sm:text-sm font-black uppercase tracking-wider text-daun-400">Ekosistem Digital Kepramaraan Ambaran</span>
             </div>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="150">
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-transparent mb-6 sm:mb-8 leading-[1.05]" aria-level="1">
-              <span class="guest-text-gradient block">Satya dan Darma</span>
-              <span class="relative inline-block guest-text-gradient-gold">dalam satu genggaman.</span>
+              <span class="guest-text-gradient block">{{ ambalanNama }}</span>
+              <span class="relative inline-block guest-text-gradient-gold">Generasi Muda Berprestasi.</span>
             </h1>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="250">
             <p class="mx-auto mt-4 sm:mt-6 max-w-2xl text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
-              Platform terpadu untuk anggota, pembina, pengurus, dan alumni Ambalan. Kelola SKU, presensi, kas, inventaris, dan kabar ambalan secara transparan dan efisien.
+              Platform terpadu untuk anggota, pembina, pengurus, dan alumni Ambaran. Kelola SKU, presensi, kas, inventaris, dan kabar ambalan secara transparan dan efisien.
             </p>
           </ScrollReveal>
 
@@ -65,34 +66,107 @@
             </div>
           </ScrollReveal>
 
-          <!-- Stat Badge — data asli dari store -->
+          <!-- Info inti ambalan — gudep, pangkalan, tanggal berdiri -->
           <ScrollReveal animation="fade-up" :delay="450">
-            <div class="mt-10 sm:mt-12 p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
-              <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 text-center sm:text-left">
-                <div>
-                  <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Anggota Aktif</span>
-                  <span class="text-xl sm:text-2xl font-black text-krem-100 mt-1 block tabular-nums">{{ stats.members }}</span>
-                </div>
-                <div class="w-px h-6 sm:h-8 bg-daun-500/30 mx-auto sm:mx-0"></div>
-                <div>
-                  <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Purna Ambalan</span>
-                  <span class="text-xl sm:text-2xl font-black text-krem-100 mt-1 block tabular-nums">{{ stats.alumni }}</span>
-                </div>
+            <div class="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center sm:text-left">
+              <div class="p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
+                <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Nomor Gudep</span>
+                <span class="text-xl sm:text-2xl font-black text-krem-100 tabular-nums">{{ ambalanGudep }}</span>
+              </div>
+              <div class="p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
+                <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Pangkalan</span>
+                <span class="text-xl sm:text-2xl font-black text-krem-100 break-words">{{ ambalanPangkalan }}</span>
+              </div>
+              <div class="p-4 sm:p-6 rounded-[1.5rem] border border-daun-500/20 bg-hutan-800/40 backdrop-blur-lg shadow-xl shadow-black/30">
+                <span class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400 block mb-1">Terdiri Sejak</span>
+                <span class="text-xl sm:text-2xl font-black text-krem-100 tabular-nums">{{ ambalanTanggalBerdiri }}</span>
               </div>
             </div>
           </ScrollReveal>
-        </div>
 
-        <!-- Decorative hero glow -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 h-[500px] w-[500px] rounded-full bg-daun-400/10 blur-[100px] -z-10" aria-hidden="true"></div>
-        <div class="absolute bottom-10 right-10 h-[350px] w-[350px] rounded-full bg-emas-400/10 blur-[100px] -z-10" aria-hidden="true"></div>
+          <!-- Decorative hero glow -->
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 h-[500px] w-[500px] rounded-full bg-daun-400/10 blur-[100px] -z-10" aria-hidden="true"></div>
+          <div class="absolute bottom-10 right-10 h-[350px] w-[350px] rounded-full bg-emas-400/10 blur-[100px] -z-10" aria-hidden="true"></div>
+        </div>
       </section>
 
-      <!-- ========== SAMBUTAN & PROFIL — Berdampingan, bobot visual berbeda ========== -->
-      <section id="sambutan-profil" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Sambutan pembina & profil ambalan">
+      <!-- ========== PROFIL AMBALAN — Nama, gudep, pangkalan, tanggal berdiri, alamat ========== -->
+      <section id="profil" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Profil ambalan">
         <div class="mx-auto max-w-6xl">
+          <div class="mb-8 sm:mb-12 text-center">
+            <ScrollReveal animation="fade-up">
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-3 sm:mb-5 guest-text-gradient">Profil Ambalan</h2>
+            </ScrollReveal>
+          </div>
+
           <div class="grid gap-8 sm:gap-12 lg:gap-24 md:grid-cols-2 items-start">
-            <!-- Sambutan: bobot visual lebih besar, latar gambar -->
+            <!-- Kartu informasi inti -->
+            <div class="space-y-6 sm:space-y-8">
+              <ScrollReveal animation="fade-left" :delay="50">
+                <div class="p-6 sm:p-8 rounded-[2rem] border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/10">
+                  <div class="flex items-center gap-3 sm:gap-4 mb-6">
+                    <div class="h-12 w-12 rounded-xl bg-gradient-to-br from-daun-400 to-emas-400 flex items-center justify-center shadow-lg shadow-daun-500/20">
+                      <AppIcon name="info" class="h-6 w-6 text-hutan-800" />
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-krem-100 tracking-tight">Informasi Intis</h3>
+                  </div>
+
+                  <div class="space-y-4 sm:space-y-6">
+                    <div class="flex items-start gap-4">
+                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
+                        <AppIcon name="map-pin" class="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Pangkalan</p>
+                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 break-words">{{ ambalanPangkalan }}</p>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
+                        <AppIcon name="badge" class="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Nomor Gudep</p>
+                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 tabular-nums">{{ ambalanGudep }}</p>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
+                        <AppIcon name="calendar" class="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Tanggal Berdiri</p>
+                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 tabular-nums">{{ ambalanTanggalBerdiri }}</p>
+                      </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                      <div class="h-8 w-8 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400 shrink-0">
+                        <AppIcon name="location" class="h-4 w-4" />
+                      </div>
+                      <div>
+                        <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Lokasi / Alamat</p>
+                        <p class="text-lg sm:text-xl font-extrabold text-krem-100 break-words">{{ ambalanAlamat || '-' }}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </ScrollReveal>
+
+              <!-- Deskripsi singkat -->
+              <ScrollReveal animation="fade-left" :delay="150">
+                <div class="p-6 sm:p-8 rounded-[2rem] border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/10">
+                  <h4 class="text-lg sm:text-xl font-extrabold text-krem-100 mb-4 sm:mb-6">Tentang {{ ambalanNama }}</h4>
+                  <p class="text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
+                    {{ ambalanProfile || 'Ambalan ' + ambalanNama + ' adalah wadah pengembangan kepemudaan dan kepramaraan di ' + ambalanPangkalan + '. Dirikan jiwa kebersamaan, disiplin, dan prestasi bagi setiap anggotanya.' }}
+                  </p>
+                </div>
+              </ScrollReveal>
+            </div>
+
+            <!-- Sambutan pembina -->
             <div class="relative rounded-[2rem] overflow-hidden border border-daun-500/30 bg-hutan-700/50 shadow-2xl shadow-daun-500/10">
               <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=1600')] bg-cover bg-center bg-no-repeat opacity-35 blend-mode-multiply" aria-hidden="true"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-hutan-800 via-hutan-800/70 to-transparent" aria-hidden="true"></div>
@@ -139,57 +213,11 @@
                 </ScrollReveal>
               </div>
             </div>
-
-            <!-- Profil: bobot visual ringan, info singkat -->
-            <div class="space-y-6 sm:space-y-8">
-              <ScrollReveal animation="fade-left" :delay="50">
-                <div class="flex items-center gap-3">
-                  <div class="h-12 w-12 rounded-xl bg-gradient-to-br from-daun-400 to-emas-400 flex items-center justify-center shadow-lg shadow-daun-500/20">
-                    <AppIcon name="map-pin" class="h-6 w-6 text-hutan-800" />
-                  </div>
-                  <h3 class="text-2xl sm:text-3xl font-extrabold text-krem-100 tracking-tight">Profil Ambalan</h3>
-                </div>
-              </ScrollReveal>
-
-              <ScrollReveal animation="fade-left" :delay="150">
-                <p class="text-base sm:text-lg leading-relaxed font-medium text-krem-300/90">
-                  {{ ambalanProfile || 'Ambalan ' + ambalanNama + ' adalah wadah pengembangan kepemudaan dan kepramaraan di SMAN 2 Maros.' }}
-                </p>
-              </ScrollReveal>
-
-              <ScrollReveal animation="fade-left" :delay="200">
-                <div class="p-4 sm:p-6 rounded-xl border border-daun-500/20 bg-hutan-800/30 shadow-lg shadow-daun-500/10">
-                  <div class="flex items-center gap-3 sm:gap-4 mb-2 sm:mb-3">
-                    <div class="h-8 sm:h-10 w-8 sm:w-10 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400">
-                      <AppIcon name="map-pin" class="h-4 sm:h-5 w-4 sm:w-5" />
-                    </div>
-                    <div>
-                      <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Lokasi Ambalan</p>
-                      <p class="text-lg sm:text-xl font-extrabold text-krem-100 break-words">{{ ambalanAlamat || '-' }}</p>
-                    </div>
-                  </div>
-                </div>
-              </ScrollReveal>
-
-              <ScrollReveal animation="fade-left" :delay="250">
-                <div class="p-4 sm:p-6 rounded-xl border border-daun-500/20 bg-hutan-800/30 shadow-lg shadow-daun-500/10">
-                  <div class="flex items-center gap-3 sm:gap-4 mb-2 sm:mb-3">
-                    <div class="h-8 sm:h-10 w-8 sm:w-10 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400">
-                      <AppIcon name="calendar" class="h-4 sm:h-5 w-4 sm:w-5" />
-                    </div>
-                    <div>
-                      <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Terdiri sejak</p>
-                      <p class="text-lg sm:text-xl font-extrabold text-krem-100">{{ ambalanTanggalBerdiri }}</p>
-                    </div>
-                  </div>
-                </div>
-              </ScrollReveal>
-            </div>
           </div>
         </div>
       </section>
 
-      <!-- ========== STATISTIK — Ringkasan singkat, data asli ========== -->
+      <!-- ========== STATISTIK — Data asli ========== -->
       <section id="statistik" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Statistik ambalan">
         <div class="mx-auto max-w-5xl">
           <div class="mb-8 sm:mb-12 text-center">
@@ -204,7 +232,7 @@
         </div>
       </section>
 
-      <!-- ========== FITUR — Blok asymmetris (2 besar, 4 kecil), tidak seragam ========== -->
+      <!-- ========== FITUR — Layanan unggulan ========== -->
       <section id="fitur" class="py-16 sm:py-20 lg:py-28 bg-hutan-700/20 scroll-mt-20" aria-label="Layanan unggulan ambalan">
         <div class="mx-auto max-w-6xl">
           <div class="mb-8 sm:mb-12 text-center">
@@ -223,7 +251,7 @@
         </div>
       </section>
 
-      <!-- ========== GALERI — Gaya indeks catatan / asimetris ========== -->
+      <!-- ========== GALERI ========== -->
       <section id="galeri" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Galeri kegiatan">
         <div class="mx-auto max-w-6xl">
           <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 sm:gap-6 mb-8 sm:mb-12">
@@ -243,7 +271,7 @@
         </div>
       </section>
 
-      <!-- ========== PENGUMUMAN — Daftar editorial ========== -->
+      <!-- ========== PENGUMUMAN ========== -->
       <section id="pengumuman" class="py-16 sm:py-20 lg:py-28 scroll-mt-20" aria-label="Pengumuman terbaru">
         <div class="mx-auto max-w-6xl">
           <div class="mb-8 sm:mb-12 text-center">
@@ -256,7 +284,7 @@
         </div>
       </section>
 
-      <!-- ========== CTA — Kontekstual, kecil, tidak raksasa ========== -->
+      <!-- ========== CTA ========== -->
       <section id="cta" class="py-20 sm:py-24 lg:py-32 relative overflow-hidden scroll-mt-20" aria-label="Akses cepat">
         <div class="relative mx-auto max-w-4xl rounded-[1.75rem] overflow-hidden border border-daun-500/40 shadow-2xl shadow-daun-500/20 p-6 sm:p-10 lg:p-16 text-center z-10">
           <ScrollReveal animation="fade-up">
@@ -267,7 +295,7 @@
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="100">
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-4 sm:mb-6 guest-text-gradient">Wujudkan Prestasimu bersama Ambalan</h2>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-transparent mb-4 sm:mb-6 guest-text-gradient">Wujudkan Prestasimu bersama {{ ambalanNama }}</h2>
           </ScrollReveal>
 
           <ScrollReveal animation="fade-up" :delay="200">
@@ -294,7 +322,7 @@
       </section>
     </main>
 
-    <!-- Newsletter — disatukan di bawah CTA, tidak section terpisah raksasa -->
+    <!-- Newsletter -->
     <NewsletterSection :initial-email="newsletterEmail" @subscribe="handleNewsletterSubscribe" />
 
     <!-- Mobile Bottom Nav -->
@@ -312,12 +340,11 @@
 </template>
 
 <script setup>
-import { ref, computed, watch, onMounted, onUnmounted } from 'vue';
+import { ref, computed, onMounted, onUnmounted } from 'vue';
 import { usePage, router } from '@inertiajs/vue3';
 import { useGuestStore } from '@/Stores/guest';
 
 // Section Components
-import OfflineBanner from '@/Components/Guest/OfflineBanner.vue';
 import StatsSection from '@/Components/Guest/StatsSection.vue';
 import FeaturesSection from '@/Components/Guest/FeaturesSection.vue';
 import GallerySection from '@/Components/Guest/GallerySection.vue';
@@ -329,7 +356,6 @@ import NewsletterSection from '@/Components/Guest/NewsletterSection.vue';
 import AppIcon from '@/Components/AppIcon.vue';
 import ScrollReveal from '@/Components/ScrollReveal.vue';
 import ParticleBackground from '@/Components/ParticleBackground.vue';
-import { categoryIcon, formatDate } from '@/utils/guest';
 
 const guestStore = useGuestStore();
 const page = usePage();
@@ -361,8 +387,22 @@ let parallaxBg = null;
 
 // Computed
 const ambalanNama = computed(() => {
-  return page.props?.ambalan?.nama || 'Ambalan UPT SMAN 2 Maros';
+  return page.props?.ambalan?.nama || 'Ambalan Rimba Nusantara (AMBARA)';
 });
+
+const ambalanGudep = computed(() => {
+  return page.props?.ambalan?.gudep || '03-055/03-056';
+});
+
+const ambalanPangkalan = computed(() => {
+  return page.props?.ambalan?.pangkalan || 'UPT. SMAN 2 Maros';
+});
+
+const ambalanTanggalBerdiri = computed(() => {
+  return page.props?.ambalan?.tanggal_berdiri || '31 Agustus 2008';
+});
+
+const ambalanAlamat = computed(() => page.props?.ambalan?.alamat || null);
 
 const logoUrl = computed(() => {
   return page.props?.ambalan?.logo_url || '/images/Logo_Ambalan.png';
@@ -371,10 +411,6 @@ const logoUrl = computed(() => {
 const sambutanPembina = computed(() => page.props?.ambalan?.sambutan_pembina || null);
 
 const ambalanProfile = computed(() => page.props?.ambalan?.profil_singkat || null);
-
-const ambalanTanggalBerdiri = computed(() => page.props?.ambalan?.tanggal_berdiri || '-');
-
-const ambalanAlamat = computed(() => page.props?.ambalan?.alamat || null);
 
 const defaultSambutan = computed(() => `Selamat datang di Ambalan ${ambalanNama.value}. Mari bersama-sama membina generasi muda yang berakhlak mulia, disiplin, dan siap berjasa melalui kegiatan kepramaraan.`);
 
@@ -447,8 +483,8 @@ function setMetaTags() {
   const baseUrl = window.location.origin.replace(/\/+$/, '');
   const homeUrl = baseUrl + '/';
   const logoImg = baseUrl + '/images/Logo_Ambalan.png';
-  const title = 'AMBARA — Sistem Digital Ambalan SMA 2 Maros';
-  const description = 'Ekosistem digital kepramaraan: SKU, presensi, kas, inventaris, dan dashboard dalam satu platform untuk anggota SMA 2 Maros.';
+  const title = 'AMBARA — Sistem Digital Ambalan Rimba Nusantara';
+  const description = 'Ekosistem digital kepramaraan: SKU, presensi, kas, inventaris, dan dashboard dalam satu platform untuk anggota Ambalan Rimba Nusantara (AMBARA).';
 
   document.title = title;
 
@@ -490,7 +526,7 @@ function setMetaTags() {
   jsonLd.textContent = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'Ambalan UPT SMAN 2 Maros',
+    name: 'Ambalan Rimba Nusantara (AMBARA)',
     url: homeUrl,
     logo: logoImg,
     description: description,
@@ -506,7 +542,7 @@ function updateActiveSection() {
   const viewMiddle = scrollY + window.innerHeight * 0.4;
   let current = '';
 
-  const sections = ['hero', 'sambutan-profil', 'statistik', 'fitur', 'galeri', 'pengumuman', 'cta'];
+  const sections = ['hero', 'profil', 'statistik', 'fitur', 'galeri', 'pengumuman', 'cta'];
   sections.forEach((id) => {
     const el = document.getElementById(id);
     if (el && el.offsetTop <= viewMiddle) current = id;
@@ -651,6 +687,6 @@ onUnmounted(() => {
 }
 
 .guest-noise-overlay {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.15'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.15'/%3E%3E/svg%3E");
 }
 </style>
