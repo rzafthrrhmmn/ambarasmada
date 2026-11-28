@@ -1,8 +1,9 @@
 <template>
   <nav
     v-if="isMobile"
-    class="fixed bottom-0 left-0 right-0 z-40 bg-hutan-900/96 backdrop-blur-md border-t border-daun-500/30 shadow-2xl shadow-black/20"
+    class="fixed bottom-0 left-0 right-0 z-50 bg-hutan-900/96 backdrop-blur-md border-t border-daun-500/30 shadow-2xl shadow-black/20"
     aria-label="Navigasi bawah"
+    style="position: fixed !important; bottom: 0 !important; left: 0 !important; right: 0 !important;"
   >
     <div class="mx-auto flex w-full items-stretch justify-between px-2 sm:px-4 py-2">
       <a
