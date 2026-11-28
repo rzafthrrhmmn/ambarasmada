@@ -240,6 +240,34 @@
 
     @inertia
 
+    @if($isGuest)
+    <!-- Guest Bottom Nav (outside #app, fixed bottom — never scrolls) -->
+    <nav id="guest-bottom-nav" class="fixed bottom-0 left-0 right-0 z-50 bg-hutan-900/96 backdrop-blur-md border-t border-daun-500/30 shadow-2xl shadow-black/20 lg:hidden" aria-label="Navigasi bawah">
+        <div class="mx-auto flex w-full items-stretch justify-between px-2 sm:px-4 py-2">
+            <a href="/" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 text-xs font-medium transition-colors duration-200 relative text-emas-400" data-section="beranda">
+                <span class="bottom-nav-indicator absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-emas-400 opacity-100 transition-opacity duration-200" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="h-5 w-5 transition-transform duration-200 text-emas-400"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor"></circle></svg>
+                <span class="leading-none font-black">Beranda</span>
+            </a>
+            <a href="#profil" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 text-xs font-medium transition-colors duration-200 relative text-lumut-400" data-section="profil">
+                <span class="bottom-nav-indicator absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-emas-400 opacity-0 transition-opacity duration-200" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="h-5 w-5 transition-transform duration-200 text-lumut-400"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor"></circle></svg>
+                <span class="leading-none font-medium">Profil/Galeri</span>
+            </a>
+            <a href="#pengumuman" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 text-xs font-medium transition-colors duration-200 relative text-lumut-400" data-section="pengumuman">
+                <span class="bottom-nav-indicator absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-emas-400 opacity-0 transition-opacity duration-200" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="h-5 w-5 transition-transform duration-200 text-lumut-400"><path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 0 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"></path></svg>
+                <span class="leading-none font-medium">Pengumuman</span>
+            </a>
+            <a href="/daftar" class="flex flex-col items-center justify-center gap-1 px-3 py-2.5 text-xs font-medium transition-colors duration-200 relative text-lumut-400" data-section="daftar">
+                <span class="bottom-nav-indicator absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-emas-400 opacity-0 transition-opacity duration-200" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="h-5 w-5 transition-transform duration-200 text-lumut-400"><path d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m0 0l3-3m0 0l-3-3m3 3H9"></path></svg>
+                <span class="leading-none font-medium">Masuk/Daftar</span>
+            </a>
+        </div>
+    </nav>
+    @endif
+
     <noscript>
         <div style="
             position: fixed;
@@ -283,6 +311,59 @@
             document.body.classList.remove('menu-open');
             document.documentElement.classList.remove('menu-open');
         }
+
+        // Guest Bottom Nav — active section tracking via IntersectionObserver
+        (function () {
+            const navLinks = document.querySelectorAll('#guest-bottom-nav a[data-section]');
+            if (navLinks.length === 0) return;
+
+            const sectionMap = {
+                beranda: 'hero',
+                profil: 'profil',
+                pengumuman: 'pengumuman',
+                daftar: null,
+            };
+
+            function setActive(sectionId) {
+                navLinks.forEach((link) => {
+                    const isActive = sectionMap[link.dataset.section] === sectionId;
+                    link.classList.toggle('text-emas-400', isActive);
+                    link.classList.toggle('text-lumut-400', !isActive);
+                    link.classList.toggle('font-black', isActive);
+                    link.classList.toggle('font-medium', !isActive);
+
+                    const indicator = link.querySelector('.bottom-nav-indicator');
+                    if (indicator) {
+                        indicator.style.opacity = isActive ? '1' : '0';
+                    }
+
+                    const svg = link.querySelector('svg');
+                    if (svg) {
+                        svg.classList.toggle('text-emas-400', isActive);
+                        svg.classList.toggle('text-lumut-400', !isActive);
+                    }
+
+                    const text = link.querySelector('span.leading-none');
+                    if (text) {
+                        text.classList.toggle('font-black', isActive);
+                        text.classList.toggle('font-medium', !isActive);
+                    }
+                });
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        setActive(entry.target.id);
+                    }
+                });
+            }, { threshold: 0.4 });
+
+            ['hero', 'profil', 'statistik', 'fitur', 'galeri', 'pengumuman', 'cta'].forEach((id) => {
+                const el = document.getElementById(id);
+                if (el) observer.observe(el);
+            });
+        })();
     </script>
 </body>
 </html>

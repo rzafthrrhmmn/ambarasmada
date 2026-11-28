@@ -328,13 +328,6 @@
     <!-- Newsletter -->
     <NewsletterSection :initial-email="newsletterEmail" @subscribe="handleNewsletterSubscribe" />
 
-    <!-- Mobile Bottom Nav -->
-    <GuestBottomNav
-      :is-mobile="isMobile"
-      :active-section="activeSection"
-      @navigate="onBottomNavNavigate"
-    />
-
     <!-- Dismissed Offline Banner State -->
     <template v-if="offlineBannerDismissed">
       <!-- Banner is hidden, nothing to render -->
@@ -352,7 +345,6 @@ import StatsSection from '@/Components/Guest/StatsSection.vue';
 import FeaturesSection from '@/Components/Guest/FeaturesSection.vue';
 import GallerySection from '@/Components/Guest/GallerySection.vue';
 import AnnouncementsSection from '@/Components/Guest/AnnouncementsSection.vue';
-import GuestBottomNav from '@/Components/Guest/GuestBottomNav.vue';
 import NewsletterSection from '@/Components/Guest/NewsletterSection.vue';
 import GuestFooter from '@/Components/Guest/GuestFooter.vue';
 
@@ -377,7 +369,6 @@ const scrollContainer = ref(null);
 const isMobile = ref(false);
 const isOnline = ref(typeof navigator !== 'undefined' ? navigator.onLine : true);
 const offlineBannerDismissed = ref(false);
-const activeSection = ref('');
 const newsletterEmail = ref('');
 const prefersReducedMotion = ref(
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -468,14 +459,6 @@ function navigateTo(path) {
   router.visit(path, { preserveScroll: false });
 }
 
-function onBottomNavNavigate(sectionId) {
-  activeSection.value = sectionId;
-  const el = document.getElementById(sectionId);
-  if (el) {
-    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-}
-
 function dismissOfflineBanner() {
   offlineBannerDismissed.value = true;
 }
@@ -539,30 +522,12 @@ function setMetaTags() {
   });
 }
 
-function updateActiveSection() {
-  if (!scrollContainer.value) return;
-  if (prefersReducedMotion.value) return;
-
-  const scrollY = scrollContainer.value.scrollTop;
-  const viewMiddle = scrollY + window.innerHeight * 0.4;
-  let current = '';
-
-  const sections = ['hero', 'profil', 'statistik', 'fitur', 'galeri', 'pengumuman', 'cta'];
-  sections.forEach((id) => {
-    const el = document.getElementById(id);
-    if (el && el.offsetTop <= viewMiddle) current = id;
-  });
-  activeSection.value = current;
-}
-
 function handleScroll() {
   if (!scrollContainer.value) return;
   if (prefersReducedMotion.value) return;
 
   const scrollY = scrollContainer.value.scrollTop;
   if (parallaxBg) parallaxBg.style.transform = `translateY(${scrollY * 0.2}px)`;
-
-  updateActiveSection();
 }
 
 function setupIntersectionObserver() {
