@@ -64,6 +64,7 @@ class GuestController extends Controller
                 'id' => $ambalan->id,
                 'nama' => $ambalan->nama,
                 'kode' => $ambalan->kode,
+                'alamat' => $ambalan->alamat,
                 'logo_path' => $ambalan->logo_path,
                 'logo_url' => $ambalan->logo_url ?: asset('images/Logo_Ambalan.png'),
                 'sambutan_pembina' => $ambalan->sambutan_pembina,

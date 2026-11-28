@@ -157,6 +157,20 @@
                 </p>
               </ScrollReveal>
 
+              <ScrollReveal animation="fade-left" :delay="200">
+                <div class="p-4 sm:p-6 rounded-xl border border-daun-500/20 bg-hutan-800/30 shadow-lg shadow-daun-500/10">
+                  <div class="flex items-center gap-3 sm:gap-4 mb-2 sm:mb-3">
+                    <div class="h-8 sm:h-10 w-8 sm:w-10 rounded-lg bg-daun-500/20 flex items-center justify-center text-emas-400">
+                      <AppIcon name="map-pin" class="h-4 sm:h-5 w-4 sm:w-5" />
+                    </div>
+                    <div>
+                      <p class="text-[10px] sm:text-xs font-black uppercase tracking-wider text-lumut-400">Lokasi Ambalan</p>
+                      <p class="text-lg sm:text-xl font-extrabold text-krem-100 break-words">{{ ambalanAlamat || '-' }}</p>
+                    </div>
+                  </div>
+                </div>
+              </ScrollReveal>
+
               <ScrollReveal animation="fade-left" :delay="250">
                 <div class="p-4 sm:p-6 rounded-xl border border-daun-500/20 bg-hutan-800/30 shadow-lg shadow-daun-500/10">
                   <div class="flex items-center gap-3 sm:gap-4 mb-2 sm:mb-3">
@@ -359,6 +373,8 @@ const sambutanPembina = computed(() => page.props?.ambalan?.sambutan_pembina || 
 const ambalanProfile = computed(() => page.props?.ambalan?.profil_singkat || null);
 
 const ambalanTanggalBerdiri = computed(() => page.props?.ambalan?.tanggal_berdiri || '-');
+
+const ambalanAlamat = computed(() => page.props?.ambalan?.alamat || null);
 
 const defaultSambutan = computed(() => `Selamat datang di Ambalan ${ambalanNama.value}. Mari bersama-sama membina generasi muda yang berakhlak mulia, disiplin, dan siap berjasa melalui kegiatan kepramaraan.`);
 
