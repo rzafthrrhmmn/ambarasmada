@@ -21,7 +21,7 @@
     <!-- Skip Link -->
     <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
 
-    <main id="main-content" ref="scrollContainer" class="flex-1 overflow-y-auto mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-28 lg:pt-40 pb-24 sm:pb-28 lg:pb-32" style="-webkit-overflow-scrolling: touch;">
+    <main id="main-content" ref="scrollContainer" class="flex-1 overflow-y-auto mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 pt-20 sm:pt-28 lg:pt-40 pb-32 sm:pb-28 lg:pb-32" style="-webkit-overflow-scrolling: touch;">
 
       <!-- ========== HERO — Informasi inti ambalan, CTA primer ========== -->
       <section id="hero" class="relative pt-12 sm:pt-24 pb-16 sm:pb-32 overflow-hidden scroll-mt-20" data-parallax-hero>
