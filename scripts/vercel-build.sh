@@ -35,6 +35,10 @@ echo "Running package:discover..."
 rm -f bootstrap/cache/packages.php bootstrap/cache/services.php
 $PHP_BIN -c $INI_FILE -d extension_dir="$PHP_INI_EXTENSION_DIR" ./artisan package:discover --ansi || true
 
+# Run database migrations to ensure schema is up to date on production
+echo "Running database migrations..."
+$PHP_BIN -c $INI_FILE -d extension_dir="$PHP_INI_EXTENSION_DIR" ./artisan migrate --force || true
+
 # Build frontend assets
 echo "Building frontend assets..."
 npm run build
