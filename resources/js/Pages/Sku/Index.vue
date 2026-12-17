@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="sku">
     <div class="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div>
         <p class="text-sm font-medium text-emas-400">Syarat Kecakapan Umum</p>
@@ -288,6 +289,7 @@
         </div>
       </form>
     </Modal>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -296,6 +298,7 @@ import { computed, ref } from 'vue';
 import { useForm, router, usePage } from '@inertiajs/vue3';
 import AppLayout from '@/Components/AppLayout.vue';
 import AppIcon from '@/Components/AppIcon.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import SkeletonLoader from '@/Components/SkeletonLoader.vue';
 import Modal from '@/Components/Modal.vue';
 import Pagination from '@/Components/Pagination.vue';

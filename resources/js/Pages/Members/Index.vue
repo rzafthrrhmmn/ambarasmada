@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="members">
     <PageHeader
       eyebrow="Manajemen Anggota"
       title="Direktori Anggota"
@@ -392,6 +393,7 @@
         </div>
       </form>
     </Modal>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -401,6 +403,7 @@ import { router, useForm, usePage } from '@inertiajs/vue3';
 import AppLayout from '@/Components/AppLayout.vue';
 import AppIcon from '@/Components/AppIcon.vue';
 import Modal from '@/Components/Modal.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import Pagination from '@/Components/Pagination.vue';
 import { useAccess } from '@/Composables/useAccess.js';
 

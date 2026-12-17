@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="events">
     <PageHeader eyebrow="Kegiatan" title="Manajemen Kegiatan" subtitle="Buat, kelola, dan pantau seluruh kegiatan ambalan">
       <template #actions>
         <button v-if="canManage" @click="showCreate = true" class="btn-primary">
@@ -65,6 +66,7 @@
         <button type="submit" :disabled="form.processing" class="rounded-lg bg-gradient-to-r from-[#A7B92B] to-[#6F9435] px-4 py-2 text-sm font-semibold text-white">{{ editingEvent ? 'Simpan' : 'Tambah' }}</button>
       </form>
     </Modal>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -77,6 +79,7 @@ import AppIcon from '@/Components/AppIcon.vue';
 import SkeletonLoader from '@/Components/SkeletonLoader.vue';
 import Modal from '@/Components/Modal.vue';
 import Pagination from '@/Components/Pagination.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import { useAccess } from '@/Composables/useAccess.js';
 
 defineProps({ events: Object });

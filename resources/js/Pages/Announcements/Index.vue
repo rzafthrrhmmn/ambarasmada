@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="announcements">
     <div class="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end section-animate animate-fade-up">
       <div>
         <p class="text-sm font-medium text-emas-400">Informasi Ambalan</p>
@@ -46,6 +47,7 @@
         <button type="submit" class="rounded-lg bg-gradient-to-r from-daun-400 to-[#6F9435] px-4 py-2 text-sm font-semibold text-white">Terbitkan</button>
       </form>
     </Modal>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -56,6 +58,7 @@ import AppLayout from '@/Components/AppLayout.vue';
 import AppIcon from '@/Components/AppIcon.vue';
 import SkeletonLoader from '@/Components/SkeletonLoader.vue';
 import Modal from '@/Components/Modal.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import { useAccess } from '@/Composables/useAccess.js';
 defineProps({ announcements: Object });
 const { can } = useAccess();

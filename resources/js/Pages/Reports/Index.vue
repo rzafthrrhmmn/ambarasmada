@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="reports">
     <div class="mb-6">
       <p class="text-sm font-medium text-emas-400">Laporan</p>
       <h1 class="mt-1 text-2xl font-bold text-krem-100">Laporan Ambalan</h1>
@@ -49,6 +50,7 @@
         Tidak ada laporan yang bisa diunduh untuk peran Anda saat ini.
       </p>
     </template>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -56,6 +58,7 @@
 import { computed } from 'vue';
 import AppLayout from '@/Components/AppLayout.vue';
 import AppIcon from '@/Components/AppIcon.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import { useAccess } from '@/Composables/useAccess.js';
 
 /**

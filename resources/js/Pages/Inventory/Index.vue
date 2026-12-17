@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="inventory">
     <div class="page-head">
       <div>
         <p class="page-eyebrow">Inventaris Ambalan</p>
@@ -118,6 +119,7 @@
         <button type="submit" :disabled="adjust.processing" class="btn-primary">Simpan penyesuaian</button>
       </form>
     </Modal>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -127,6 +129,7 @@ import { useForm, Link } from '@inertiajs/vue3';
 import AppLayout from '@/Components/AppLayout.vue';
 import AppIcon from '@/Components/AppIcon.vue';
 import Modal from '@/Components/Modal.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import { useAccess } from '@/Composables/useAccess.js';
 
 defineProps({ items: { type: Object, required: true } });

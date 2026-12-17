@@ -27,6 +27,7 @@ use App\Http\Controllers\MeetingController;
 use App\Http\Controllers\MemberController;
 use App\Http\Controllers\MemberPositionController;
 use App\Http\Controllers\NotificationController;
+use App\Http\Controllers\PageSettingController;
 use App\Http\Controllers\PwaController;
 use App\Http\Controllers\RegistrationController;
 use App\Http\Controllers\ReminderController;
@@ -115,7 +116,7 @@ Route::middleware(['auth'])->group(function () {
 
 // Protected application area — auth + approved + verified + not-alumni
 Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(function () {
-    Route::get('/dashboard', DashboardController::class)->name('dashboard');
+    Route::get('/dashboard', DashboardController::class)->name('dashboard')->middleware('page.enabled:dashboard');
 
     // Public read materials
     Route::get('/materials', [LearningMaterialController::class, 'index'])->name('materials.index');
@@ -131,16 +132,16 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
     Route::get('/medias/{media}', [AmbalanMediaController::class, 'show'])->name('medias.show');
 
     // Announcements
-    Route::get('/announcements', [AnnouncementController::class, 'index'])->name('announcements.index');
+    Route::get('/announcements', [AnnouncementController::class, 'index'])->name('announcements.index')->middleware('page.enabled:announcements');
 
     // Map
     Route::get('/peta', [MapController::class, 'index'])->name('peta.index');
     Route::get('/peta/kontur', [MapController::class, 'kontur'])->name('peta.kontur');
 
     // Attendance (read)
-    Route::get('/attendance', [AttendanceController::class, 'index'])->name('attendance.index');
-    Route::get('/attendance/{attendanceSession}', [AttendanceController::class, 'show'])->name('attendance.show');
-    Route::get('/attendance/{attendanceSession}/materi', [AttendanceController::class, 'downloadMateri'])->name('attendance.materi.download');
+    Route::get('/attendance', [AttendanceController::class, 'index'])->name('attendance.index')->middleware('page.enabled:attendance');
+    Route::get('/attendance/{attendanceSession}', [AttendanceController::class, 'show'])->name('attendance.show')->middleware('page.enabled:attendance');
+    Route::get('/attendance/{attendanceSession}/materi', [AttendanceController::class, 'downloadMateri'])->name('attendance.materi.download')->middleware('page.enabled:attendance');
 
     // Finance (read + store own)
     Route::get('/finance', [FinanceController::class, 'index'])->name('finance.index');
@@ -153,7 +154,7 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
 
     // Admin, Pembina, Pengurus
     Route::middleware(['role:Admin,Pembina,Pengurus'])->group(function () {
-        Route::get('/members', [MemberController::class, 'index'])->name('members.index');
+        Route::get('/members', [MemberController::class, 'index'])->name('members.index')->middleware('page.enabled:members');
         Route::post('/members', [MemberController::class, 'store'])->name('members.store')->middleware('throttle:10,1');
         Route::patch('/members/{member}', [MemberController::class, 'update'])->name('members.update')->middleware('throttle:20,1');
         Route::delete('/members/{member}', [MemberController::class, 'destroy'])->name('members.destroy')->middleware('throttle:10,1');
@@ -163,9 +164,9 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
         Route::patch('/angkatan/{angkatan}', [MemberController::class, 'angkatanUpdate'])->name('angkatan.update')->middleware('throttle:10,1');
         Route::delete('/angkatan/{angkatan}', [MemberController::class, 'angkatanDestroy'])->name('angkatan.destroy')->middleware('throttle:5,1');
 
-        Route::post('/attendance', [AttendanceController::class, 'store'])->name('attendance.store')->middleware('throttle:20,1');
-        Route::patch('/attendance/{attendanceSession}', [AttendanceController::class, 'update'])->name('attendance.update')->middleware('throttle:20,1');
-        Route::delete('/attendance/{attendanceSession}', [AttendanceController::class, 'destroy'])->name('attendance.destroy')->middleware('throttle:10,1');
+        Route::post('/attendance', [AttendanceController::class, 'store'])->name('attendance.store')->middleware('throttle:20,1', 'page.enabled:attendance');
+        Route::patch('/attendance/{attendanceSession}', [AttendanceController::class, 'update'])->name('attendance.update')->middleware('throttle:20,1', 'page.enabled:attendance');
+        Route::delete('/attendance/{attendanceSession}', [AttendanceController::class, 'destroy'])->name('attendance.destroy')->middleware('throttle:10,1', 'page.enabled:attendance');
         Route::post('/attendance/{attendanceSession}/records', [AttendanceController::class, 'storeAttendance'])->name('attendance.records.store')->middleware('throttle:20,1');
         Route::patch('/attendance-records/{attendance}', [AttendanceController::class, 'updateAttendance'])->name('attendance.records.update')->middleware('throttle:20,1');
         Route::delete('/attendance-records/{attendance}', [AttendanceController::class, 'destroyAttendance'])->name('attendance.records.destroy')->middleware('throttle:10,1');
@@ -177,13 +178,13 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
         Route::patch('/finance/{finance}', [FinanceController::class, 'update'])->name('finance.update')->middleware('throttle:20,1');
         Route::delete('/finance/{finance}', [FinanceController::class, 'destroy'])->name('finance.destroy')->middleware('throttle:10,1');
 
-        Route::get('/inventory', [InventoryController::class, 'index'])->name('inventory.index');
-        Route::post('/inventory', [InventoryController::class, 'store'])->name('inventory.store')->middleware('throttle:10,1');
-        Route::patch('/inventory/{inventory}', [InventoryController::class, 'update'])->name('inventory.update')->middleware('throttle:20,1');
-        Route::delete('/inventory/{inventory}', [InventoryController::class, 'destroy'])->name('inventory.destroy')->middleware('throttle:10,1');
-        Route::get('/inventory/{inventory}/movements', [InventoryController::class, 'movements'])->name('inventory.movements');
-        Route::post('/inventory-loans', [InventoryController::class, 'loan'])->name('inventory.loans.store')->middleware('throttle:10,1');
-        Route::patch('/inventory-loans/{inventoryLoan}/return', [InventoryController::class, 'returnLoan'])->name('inventory.loans.return')->middleware('throttle:10,1');
+        Route::get('/inventory', [InventoryController::class, 'index'])->name('inventory.index')->middleware('page.enabled:inventory');
+        Route::post('/inventory', [InventoryController::class, 'store'])->name('inventory.store')->middleware('throttle:10,1', 'page.enabled:inventory');
+        Route::patch('/inventory/{inventory}', [InventoryController::class, 'update'])->name('inventory.update')->middleware('throttle:20,1', 'page.enabled:inventory');
+        Route::delete('/inventory/{inventory}', [InventoryController::class, 'destroy'])->name('inventory.destroy')->middleware('throttle:10,1', 'page.enabled:inventory');
+        Route::get('/inventory/{inventory}/movements', [InventoryController::class, 'movements'])->name('inventory.movements')->middleware('page.enabled:inventory');
+        Route::post('/inventory-loans', [InventoryController::class, 'loan'])->name('inventory.loans.store')->middleware('throttle:10,1', 'page.enabled:inventory');
+        Route::patch('/inventory-loans/{inventoryLoan}/return', [InventoryController::class, 'returnLoan'])->name('inventory.loans.return')->middleware('throttle:10,1', 'page.enabled:inventory');
 
         Route::post('/announcements', [AnnouncementController::class, 'store'])->name('announcements.store')->middleware('throttle:10,1');
         Route::patch('/announcements/{announcement}', [AnnouncementController::class, 'update'])->name('announcements.update')->middleware('throttle:20,1');
@@ -206,7 +207,7 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
         Route::post('/members/{member}/position', [MemberPositionController::class, 'store'])->name('members.position.store')->middleware('throttle:10,1');
         Route::delete('/members/{member}/position/{position}', [MemberPositionController::class, 'destroy'])->name('members.position.destroy')->middleware('throttle:10,1');
 
-        Route::get('/events', [EventController::class, 'index'])->name('events.index');
+        Route::get('/events', [EventController::class, 'index'])->name('events.index')->middleware('page.enabled:events');
         Route::post('/events', [EventController::class, 'store'])->name('events.store')->middleware('throttle:10,1');
         Route::patch('/events/{event}', [EventController::class, 'update'])->name('events.update')->middleware('throttle:20,1');
         Route::delete('/events/{event}', [EventController::class, 'destroy'])->name('events.destroy')->middleware('throttle:10,1');
@@ -302,7 +303,7 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
 
     // SKU & TKK (Anggota submit, Admin/Pembina/Pengurus approve)
     Route::middleware(['role:Anggota,Admin,Pembina,Pengurus'])->group(function () {
-        Route::get('/sku', [SkuController::class, 'index'])->name('sku.index');
+        Route::get('/sku', [SkuController::class, 'index'])->name('sku.index')->middleware('page.enabled:sku');
         Route::post('/sku', [SkuController::class, 'store'])->name('sku.store')->middleware('throttle:10,1');
 
         Route::middleware(['role:Admin,Pembina,Pengurus'])->group(function () {
@@ -320,8 +321,8 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
     });
 
     // Profile
-    Route::get('/profile', [MemberController::class, 'profile'])->name('member.profile.show');
-    Route::patch('/profile', [MemberController::class, 'updateProfile'])->name('member.profile.update')->middleware('throttle:10,1');
+    Route::get('/profile', [MemberController::class, 'profile'])->name('member.profile.show')->middleware('page.enabled:profile');
+    Route::patch('/profile', [MemberController::class, 'updateProfile'])->name('member.profile.update')->middleware('throttle:10,1', 'page.enabled:profile');
 
     // PWA
     Route::post('/pwa/devices', [PwaController::class, 'registerDevice'])->name('pwa.devices.store')->middleware('throttle:20,1');
@@ -341,11 +342,18 @@ Route::middleware(['auth', 'approved', 'verified', 'not-alumni'])->group(functio
     Route::patch('/settings', [SettingsController::class, 'update'])->name('settings.update')->middleware('throttle:10,1');
     Route::patch('/settings/password', [SettingsController::class, 'updatePassword'])->name('settings.password.update')->middleware('throttle:5,1');
 
+    // Kontrol ketersediaan halaman (Coming Soon) — hanya Admin
+    Route::middleware(['role:Admin'])->prefix('page-settings')->name('page-settings.')->group(function () {
+        Route::get('/', [PageSettingController::class, 'index'])->name('index');
+        Route::patch('/{pageSetting}', [PageSettingController::class, 'update'])->name('update')->middleware('throttle:10,1');
+        Route::delete('/{pageSetting}', [PageSettingController::class, 'destroy'])->name('destroy')->middleware('throttle:10,1');
+    });
+
     // Global search
     Route::get('/search', [SearchController::class, 'index'])->name('search.index')->middleware('throttle:30,1');
 
     // Reports
-    Route::get('/reports', [ReportController::class, 'index'])->name('reports.index');
+    Route::get('/reports', [ReportController::class, 'index'])->name('reports.index')->middleware('page.enabled:reports');
     Route::get('/reports/finance/pdf', [ReportController::class, 'financePdf'])->name('reports.finance.pdf');
     Route::get('/reports/members/csv', [ReportController::class, 'membersCsv'])->name('reports.members.csv');
     Route::get('/reports/attendance/pdf', [ReportController::class, 'attendancePdf'])->name('reports.attendance.pdf');

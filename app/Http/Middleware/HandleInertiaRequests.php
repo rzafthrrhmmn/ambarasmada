@@ -5,6 +5,7 @@ namespace App\Http\Middleware;
 use App\Models\Ambalan;
 use App\Models\Notification;
 use App\Models\User;
+use App\Services\PageAvailabilityService;
 use Illuminate\Http\Request;
 use Inertia\Middleware;
 
@@ -46,6 +47,7 @@ class HandleInertiaRequests extends Middleware
                 ? User::where('status', 'pending')->count()
                 : null,
             'flash' => $this->flashMessages($request),
+            'pageSettings' => app(PageAvailabilityService::class)->all(),
         ];
     }
 

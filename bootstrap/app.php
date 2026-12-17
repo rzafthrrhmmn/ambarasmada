@@ -3,6 +3,7 @@
 use App\Http\Middleware\EnsureApproved;
 use App\Http\Middleware\EnsureJuruUang;
 use App\Http\Middleware\EnsureNotAlumni;
+use App\Http\Middleware\EnsurePageIsEnabled;
 use App\Http\Middleware\EnsureRole;
 use App\Http\Middleware\HandleInertiaRequests;
 use App\Http\Middleware\SecurityHeaders;
@@ -36,6 +37,7 @@ $app = Application::configure(basePath: $basePath)
             'pembina' => EnsureRole::class.':Pembina,Admin',
             'not-alumni' => EnsureNotAlumni::class,
             'juru-uang' => EnsureJuruUang::class,
+            'page.enabled' => EnsurePageIsEnabled::class,
         ]);
         $middleware->redirectTo(guests: fn () => route('login'));
         $middleware->trustProxies('*');

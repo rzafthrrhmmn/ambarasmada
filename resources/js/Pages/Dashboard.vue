@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="dashboard">
     <PageHeader
       eyebrow="Pangkalan"
       title="Pantau Ambalan"
@@ -133,6 +134,7 @@
         <p v-else class="empty-inline">Belum ada gugus depan.</p>
       </div>
     </section>
+    </PageGuard>
   </AppLayout>
 </template>
 
@@ -143,6 +145,7 @@ import ActivityCalendar from '@/Components/ActivityCalendar.vue';
 import UpcomingActivities from '@/Components/UpcomingActivities.vue';
 import SkeletonLoader from '@/Components/SkeletonLoader.vue';
 import PageHeader from '@/Components/PageHeader.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import { computed } from 'vue';
 import { Link, usePage } from '@inertiajs/vue3';
 import AppLayout from '@/Components/AppLayout.vue';

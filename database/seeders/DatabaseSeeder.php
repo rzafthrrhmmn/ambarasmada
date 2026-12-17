@@ -33,6 +33,7 @@ class DatabaseSeeder extends Seeder
         $this->call(LearningMaterialSeeder::class);
         $this->call(PengurusPositionSeeder::class);
         $this->call(TkkWajibPenegakSeeder::class);
+        $this->call(PageSettingSeeder::class);
 
         $ambalan = Ambalan::updateOrCreate(
             ['kode' => 'SMAN2MAROS'],

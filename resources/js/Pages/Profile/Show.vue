@@ -1,5 +1,6 @@
 <template>
   <AppLayout>
+    <PageGuard pageKey="profile">
     <div class="mb-6">
       <p class="text-sm font-medium text-emas-400">Akun Saya</p>
       <h1 class="mt-1 text-2xl font-bold text-krem-100">Profil Anggota</h1>
@@ -115,6 +116,7 @@
       @close="closeCropModal"
       @crop="handleCrop"
     />
+    </PageGuard>
   </AppLayout>
 </template>
 <script setup>
@@ -124,6 +126,7 @@ import { useToast } from 'vue-toastification';
 import AppLayout from '@/Components/AppLayout.vue';
 import KtaCard from '@/Components/KtaCard.vue';
 import CropModal from '@/Components/CropModal.vue';
+import PageGuard from '@/Components/PageGuard.vue';
 import { useAccess } from '@/Composables/useAccess.js';
 import ktaCardCss from '../../../css/kta-card.css?raw';
 import printCss from '../../../css/print.css?raw';
