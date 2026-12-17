@@ -338,6 +338,14 @@ class MemberController extends Controller
                 );
             }
 
+            $ambalan = Ambalan::firstOrCreate(
+                ['kode' => 'SMAN2MAROS'],
+                [
+                    'nama' => 'Ambalan UPT SMAN 2 Maros',
+                    'status' => 'Aktif',
+                ]
+            );
+
             $member = Member::create([
                 'user_id' => $request->user()->id,
                 'nta' => $request->user()->username ?? 'USER-'.$request->user()->id,
@@ -345,7 +353,7 @@ class MemberController extends Controller
                 'nomor_urut' => 999,
                 'nta_username' => $request->user()->username ?? 'USER-'.$request->user()->id,
                 'nama_lengkap' => $request->user()->name ?? 'Pengguna '.$request->user()->id,
-                'ambalan_id' => Ambalan::value('id') ?? 1,
+                'ambalan_id' => $ambalan->id,
                 'kelas' => '-',
                 'tingkatan' => 'Tamu',
                 'tahun_lulus' => null,
@@ -386,6 +394,14 @@ class MemberController extends Controller
                 );
             }
 
+            $ambalan = Ambalan::firstOrCreate(
+                ['kode' => 'SMAN2MAROS'],
+                [
+                    'nama' => 'Ambalan UPT SMAN 2 Maros',
+                    'status' => 'Aktif',
+                ]
+            );
+
             $member = Member::create([
                 'user_id' => $request->user()->id,
                 'nta' => $request->user()->username ?? 'USER-'.$request->user()->id,
@@ -393,7 +409,7 @@ class MemberController extends Controller
                 'nomor_urut' => 999,
                 'nta_username' => $request->user()->username ?? 'USER-'.$request->user()->id,
                 'nama_lengkap' => $request->user()->name ?? 'Pengguna '.$request->user()->id,
-                'ambalan_id' => Ambalan::value('id') ?? 1,
+                'ambalan_id' => $ambalan->id,
                 'kelas' => '-',
                 'tingkatan' => 'Tamu',
                 'tahun_lulus' => null,

@@ -15,6 +15,7 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
+use Inertia\Testing\AssertableInertia;
 use Symfony\Component\HttpKernel\Exception\HttpException;
 use Tests\TestCase;
 
@@ -425,5 +426,30 @@ class Iso25010WhiteboxTest extends TestCase
     public function test_wb_auth_guest_is_not_authenticated(): void
     {
         $this->assertFalse(Auth::check());
+    }
+
+    // =========================================================================
+    // WHITEBOX: Profile Page (Reproduce Admin 500 Error)
+    // =========================================================================
+
+    public function test_wb_profile_page_user_without_member_record_and_no_ambalan(): void
+    {
+        // Simulate production: no Ambalan records exist
+        Ambalan::query()->delete();
+
+        $user = User::create([
+            'username' => 'admin_no_member_'.uniqid(),
+            'name' => 'Admin No Member',
+            'email' => 'admin_nomember_'.uniqid().'@test.com',
+            'password' => Hash::make('password123'),
+            'role' => 'Admin',
+            'is_active' => true,
+            'status' => 'approved',
+            'email_verified_at' => now(),
+        ]);
+
+        $this->actingAs($user)->get('/profile')
+            ->assertOk()
+            ->assertInertia(fn (AssertableInertia $page) => $page->component('Profile/Show'));
     }
 }
