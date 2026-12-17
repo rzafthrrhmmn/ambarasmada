@@ -332,8 +332,8 @@ class MemberController extends Controller
                     [
                         'nomor' => '001',
                         'nama' => "Angkatan {$year}",
-                        'is_active' => true,
-                        'is_current' => true,
+                        'is_active' => DB::raw('true'),
+                        'is_current' => DB::raw('true'),
                     ]
                 );
             }
@@ -388,8 +388,8 @@ class MemberController extends Controller
                     [
                         'nomor' => '001',
                         'nama' => "Angkatan {$year}",
-                        'is_active' => true,
-                        'is_current' => true,
+                        'is_active' => DB::raw('true'),
+                        'is_current' => DB::raw('true'),
                     ]
                 );
             }
