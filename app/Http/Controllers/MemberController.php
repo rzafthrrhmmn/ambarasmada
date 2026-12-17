@@ -40,8 +40,9 @@ class MemberController extends Controller
                 'Non-Aktif' => 'Non-Aktif',
                 'Alumni' => 'Alumni',
             ];
-            if (isset($statusMap[$request->string('status')])) {
-                $query->where('status_aktif', $statusMap[$request->string('status')]);
+            $statusValue = (string) $request->string('status');
+            if (isset($statusMap[$statusValue])) {
+                $query->where('status_aktif', $statusMap[$statusValue]);
             }
         }
 
