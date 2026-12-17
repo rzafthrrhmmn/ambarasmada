@@ -1,0 +1,155 @@
+=== PAGE 39 ===
+31 
+ 
+ 
+ 5. Analisis Uji Statistik  
+Untuk menguji signifikansi perbedaan durasi waktu operasional sebelum 
+(pre-test) dan sesudah ( post-test) penerapan sistem PWA secara statistik, dilakukan 
+pengujian berbantuan perangkat lunak SPSS dengan alur sebagai berikut:  
+a. Uji Normalitas  
+Menggunakan uji Shapiro -Wilk (sesuai untuk ukuran sampel kecil, 𝑛 <
+ 50, seperti kelompok pengurus) pada taraf signifikansi α= 0,05. Data dinyatakan 
+berdistribusi normal jika nilai signifikansi (𝑝−𝑣𝑎𝑙𝑢 𝑒)> 0,05. 
+b. Uji Beda Berpasangan ( Pre-Test vs. Post-Test) 
+Jika data berdistribusi normal digunakan uji parametrik Paired Sample t-
+Test; apabila data tidak berdistribusi normal digunakan uji non -parametrik 
+Wilcoxon Signed -Rank Test, pada taraf signifikansi α= 0,05. Perbedaan 
+dinyatakan signifikan secara statistik jika nilai Sig. (2 -tailed)  < 0,05. 
+ 
+I. Prosedur Penelitian  
+Prosedur peneli tian ini menerapkan Model Pengembangan Waterfall 
+(System Development Life Cycle  - SDLC). Metode Waterfall dipilih karena 
+menawarkan alur kerja sekuensial yang terstruktur, sistematis, dan disiplin, di mana 
+setiap tahapan harus diselesaikan secara menyeluru h sebelum melangkah ke tahap 
+berikutnya (Aldi, 2022; Anjaya & Tanwijaya, 2025; Halim & Tanwijaya, 2025; 
+Herawati et al., 2021; Lontaan & Sinadia, 2024; Saravanos & Curinga, 2023; Ziky 
+et al., 2025). Pendekatan ini menunjukkan efisiensi tertinggi apabila 
+diimplementasikan pada proyek rekayasa perangkat lunak yang seluruh cakupan 
+dan spesifikasi teknisnya dapat didefinisikan secara eksplisit sejak awal 
+(Pargaonkar, 2023; Saravanos & Curinga, 2023).  
+Penggunaan model Waterfall  dipilih karena seluruh kebutuhan utama 
+operasional organisasi berdasarkan gambaran kondisi awal pada Latar Belakang 
+mulai dari tata kelola administrasi keanggotaan, rekapitulasi presensi latihan 
+berbasis QR Code, verifikasi bertingkat Syarat Kecakapan Umu m (SKU) dan 
+
+=== PAGE 40 ===
+32 
+ 
+ 
+ Syarat Kecakapan Khusus (SKK), penyediaan dashboard sesuai peran, hingga 
+skema offline -first berbasis Service Worker , Cache Storage , dan penyimpanan lokal 
+dapat dipetakan secara terstruktur pada tahap awal pengembangan; sementara 
+modul lain sep erti pengelolaan inventaris perlengkapan tetap diakomodasi dalam 
+kerangka ekosistem dan/atau pengembangan lanjutan (Fibrian et al., 2026; 
+Petcharat & Sutthirak, 2024).  
+Prosedur pengembangan PWA Kepramukaan ini mengadopsi 5 tahapan 
+berurutan Waterfall, di m ana luaran ( output ) dari suatu tingkatan dimanfaatkan 
+sebagai masukan ( input ) bagi fase berikutnya, sekaligus mewajibkan adanya 
+evaluasi berkala sebelum melangkah ke tahap baru (Liu & Badarch, 2023; Ziky et 
+al., 2025). Kelima fase tersebut meliputi: Requir ements Analysis , System Design , 
+Implementation , Integration & Testing , serta Operation & Maintenance  
+(Pargaonkar, 2023; Saravanos & Curinga, 2023).  
+ 
+Gambar 3. 1 Tahapan Metode Waterfall ( Pargaonkar, 2023 ) 
+ 
+Langkah -langkah operasional prosedur penelitian berdasarkan tahapan 
+metode Waterfall diuraikan sebagai berikut:  
+ 
+1. Requirements analysis  (analisis kebutuhan)  
+a. Elisitas masalah & analisis inefisiensi  
+Pada tahap ini, pendalaman dilakukan terhadap permasalahan operasional 
+di Ambalan SMAN 2 Maros sebagaimana diuraikan pada Latar Belakang  seperti 
+alur pencatatan presensi, proses verifikasi SKU/SKK, serta pengelolaan arsip/data  
+guna merinci kebutuhan fungsional dan nonfung sional sistem sebelum masuk ke 
+tahap perancangan (Elakya, 2025; Oktaviane & Rukhviyanti, 2026).  
+
+
+=== PAGE 41 ===
+33 
+ 
+ 
+  
+b. Role -Based Access Control  (RBAC)  
+Perumusan spesifikasi hak akses pengguna dilakukan secara hierarkis sesuai 
+peran pada sistem (pengurus/admin, pembina/verifika tor, anggota penegak, serta 
+peran pendukung seperti alumni) guna menjamin transparansi administrasi dan 
+keteraturan alur kerja operasional (Herdiyanto & Lukman, 2022; Budisantoso et al., 
+2025).  
+ 
+c. Spesifikasi arsitektur offline -first 
+Kebutuhan teknis PWA dirumuskan menggunakan Service Worker  dan 
+IndexedDB  untuk menjamin aplikasi tetap berfungsi secara optimal tanpa 
+bergantung pada koneksi internet yang fluktuatif saat kegiatan luar ruangan 
+(outdoor ) (Srinivas Lingolu & Dobbala, 2022; C herukuri, 2024).  
+2. System design  (perancangan sistem)  
+a. Pemodelan alur kerja & basis data 
+Sebagai gambaran awal pemodelan sistem pada tahap proposal, disusun 
+rancangan awal alur logika dan struktur data terpusat menggunakan Use Case 
+Diagram , Flowchart , dan Entity Relationship Diagram  (ERD) untuk mencegah 
+duplikasi data dan mempercepat konsolidasi (Agarwaal, 2024; Herdiyanto & 
+Lukman, 2022), yang selanjutnya ditinjau dan disempurnakan pada tahap System 
+Design . 
+
+=== PAGE 42 ===
+34 
+ 
+ 
+  
+Gambar 3. 2 Use Case Sistem Digital Kepramukaan  
+ 
+ 
+Gambar 3. 3 Flowchart (Alur Kerja) Sistem Digital Kepramukaan  
+
+
+=== PAGE 43 ===
+35 
+ 
+ 
+  
+Gambar 3. 4 Entity Relationship Diagram (ERD)  
+Catatan: Ketiga diagram di atas (Use Case, Flowchart, dan ERD) merupakan 
+rancangan awal pemodelan sistem pada tahap proposal untuk 
+menggambarkan alur proses dan struktur data secara terpusat; fitur, 
+aktor, maupun tabel/rel asi pendukung di luar modul inti pengujian 
+(seperti inventaris, keuangan, dan fitur lanjutan) diakomodasi dalam 
+kerangka ekosistem/pengembangan lanjutan serta akan ditinjau dan 
+disempurnakan kembali pada tahap System Design.  
+ 
+b. Desain antarmuka (UI/UX) & PWA  
+Rancangan awal antarmuka ( wireframe /mockup ) yang responsif lintas 
+perangkat disusun sebagai acuan visual awal, dan pada tahap System Design  
+dilengkapi dengan konfigurasi Web App Manifest  agar aplikasi dapat dipasang di 
+layar utama ( Add to Home Screen ) serta penetapan strategi caching  untuk akses 
+offline  (Cherukuri, 2024; Petcharat & Sutthirak, 2024).  
+ 
+ 
+ 
+ 
+
+
+=== PAGE 44 ===
+36 
+ 
+ 
+  
+ 
+Gambar 3. 5 Wireframe UI/UX Sistem Digital Kepramuk aan 
+Catatan: Tampilan wireframe merupakan rancangan awal antarmuka 
+(mockup/placeholder) pada tahap proposal; angka statistik (seperti 
+jumlah anggota/kegiatan), nama contoh, maupun menu pendukung 
+pada tampilan tersebut bersifat ilustrasi desain dan akan dis esuaikan 
+dengan kebutuhan final serta fokus modul inti pada tahap System 
+Design.  
+ 
+3. Implementation  (pengimplementasian/ pengodean)  
+a. Konstruksi perangkat lunak  
+Pembangunan PWA dilakukan menggunakan basis kode web modern, 
+konfigurasi Service Worker  untuk penanganan jaringan dan sinkronisasi latar 
+belakang, modul presensi QR Code, serta modul verifikasi bertingkat SKU/SKK 
+(Pantelakis et al., 2021; Petcharat & Sutth irak, 2024).  
+b. Pengujian unit (unit testing ) 
+Pengujian terpisah dilakukan pada setiap komponen kode program untuk 
+memastikan seluruh logika fungsi berjalan dengan benar sebelum disatukan 
+(Pargaonkar, 2023).  
+ 
+

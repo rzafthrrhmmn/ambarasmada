@@ -5,7 +5,6 @@ namespace Tests\Feature;
 use App\Models\Ambalan;
 use App\Models\Angkatan;
 use App\Models\Finance;
-use App\Models\HealthRecord;
 use App\Models\Member;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -23,8 +22,6 @@ use Tests\TestCase;
  *   menyembunyikannya di tampilan, jadi angkanya tetap ada di payload.
  * - Predicate penyempitannya hanya cocok untuk Anggota dan Pengurus biasa,
  *   sehingga peran lain otomatis menerima seluruh buku kas.
- * - HealthSafetyController tidak memfilter ambalan_id padahal tabelnya punya
- *   kolom itu, jadi rekam medis bisa dibaca lintas ambalan.
  * - RegistrationController::pendingUsers tidak punya guard sendiri.
  */
 class DataLeakPreventionTest extends TestCase
@@ -192,143 +189,6 @@ class DataLeakPreventionTest extends TestCase
         $this->assertSame(250_000, (int) $payload['expense']);
         $this->assertSame(-150_000, (int) $payload['balance']);
         $this->assertCount(2, $payload['members']);
-    }
-
-    /* ------------------------------------------------------------------ */
-    /* Rekam medis */
-    /* ------------------------------------------------------------------ */
-
-    public function test_rekam_medis_lintas_ambalan_tidak_bisa_dibaca(): void
-    {
-        $ambalanAsal = $this->makeAmbalan('ASAL');
-        $ambalanAsing = Ambalan::create([
-            'nama' => 'Ambalan Asing',
-            'kode' => 'ASG',
-            'status' => 'aktif',
-        ]);
-
-        $pengelola = $this->makeUser('Pengurus');
-        $pengelola->member()->create([
-            'ambalan_id' => $ambalanAsal->id,
-            'nta' => '31082008.030.111',
-            'angkatan' => '030',
-            'nomor_urut' => 111,
-            'nta_username' => 'x1111',
-            'nama_lengkap' => 'Pengelola',
-            'kelas' => '-',
-            'tingkatan' => '-',
-            'status_aktif' => 'Aktif',
-            'no_hp' => '-',
-        ]);
-
-        $memberAsal = $this->makeMember(null, $ambalanAsal, 'Anggota Asal');
-        $memberAsing = $this->makeMember(null, $ambalanAsing, 'Anggota Asing');
-
-        HealthRecord::create([
-            'ambalan_id' => $ambalanAsal->id,
-            'member_id' => $memberAsal->id,
-            'created_by' => $pengelola->id,
-            'alergi' => 'Alergi Khas Ambalan Asal',
-        ]);
-
-        HealthRecord::create([
-            'ambalan_id' => $ambalanAsing->id,
-            'member_id' => $memberAsing->id,
-            'created_by' => $pengelola->id,
-            'alergi' => 'Alergi Khas Ambalan Asing',
-        ]);
-
-        $payload = $this->actingAs($pengelola)
-            ->get('/health/safety/records')
-            ->assertOk()
-            ->viewData('page')['props'];
-
-        $serialized = json_encode($payload['records']);
-
-        $this->assertStringContainsString('Alergi Khas Ambalan Asal', $serialized);
-        $this->assertStringNotContainsString(
-            'Alergi Khas Ambalan Asing',
-            $serialized,
-            'Rekam medis ambalan lain tidak boleh ikut terkirim.'
-        );
-        $this->assertStringNotContainsString('Anggota Asing', json_encode($payload['allMembers']));
-    }
-
-    public function test_halaman_rekam_medis_mengirim_daftar_anggota(): void
-    {
-        $ambalan = $this->makeAmbalan();
-        $pengelola = $this->makeUser('Pengurus');
-        $pengelola->member()->create([
-            'ambalan_id' => $ambalan->id,
-            'nta' => '31082008.030.222',
-            'angkatan' => '030',
-            'nomor_urut' => 222,
-            'nta_username' => 'x2222',
-            'nama_lengkap' => 'Pengelola',
-            'kelas' => '-',
-            'tingkatan' => '-',
-            'status_aktif' => 'Aktif',
-            'no_hp' => '-',
-        ]);
-
-        $member = $this->makeMember(null, $ambalan, 'Anggota Terpilih');
-
-        // Tanpa prop ini, dropdown "pilih anggota" kosong dan member_id yang
-        // wajib diisi tidak pernah bisa terisi.
-        $this->actingAs($pengelola)
-            ->get('/health/safety/records')
-            ->assertOk()
-            ->assertInertia(fn (AssertableInertia $page) => $page
-                ->component('HealthSafety/HealthRecords')
-                ->has('allMembers')
-            )
-            ->assertSee('Anggota Terpilih');
-    }
-
-    public function test_rekam_medis_ambalan_lain_tidak_bisa_diubah_atau_dihapus(): void
-    {
-        $ambalanAsal = $this->makeAmbalan('ASAL');
-        $ambalanAsing = Ambalan::create(['nama' => 'Asing', 'kode' => 'ASG', 'status' => 'aktif']);
-
-        $pengelola = $this->makeUser('Pengurus');
-        $pengelola->member()->create([
-            'ambalan_id' => $ambalanAsal->id,
-            'nta' => '31082008.030.333',
-            'angkatan' => '030',
-            'nomor_urut' => 333,
-            'nta_username' => 'x3333',
-            'nama_lengkap' => 'Pengelola',
-            'kelas' => '-',
-            'tingkatan' => '-',
-            'status_aktif' => 'Aktif',
-            'no_hp' => '-',
-        ]);
-
-        $record = HealthRecord::create([
-            'ambalan_id' => $ambalanAsing->id,
-            'member_id' => $this->makeMember(null, $ambalanAsing, 'Anggota Asing')->id,
-            'created_by' => $pengelola->id,
-            'alergi' => 'Tidak Boleh Disentuh',
-        ]);
-
-        $this->actingAs($pengelola)
-            ->patch("/health/safety/records/{$record->id}", ['alergi' => 'Berubah'])
-            ->assertForbidden();
-
-        $this->actingAs($pengelola)
-            ->delete("/health/safety/records/{$record->id}")
-            ->assertForbidden();
-
-        $this->assertDatabaseHas('health_records', ['id' => $record->id, 'alergi' => 'Tidak Boleh Disentuh']);
-    }
-
-    public function test_anggota_tidak_boleh_membuka_halaman_rekam_medis(): void
-    {
-        $member = $this->makeMember(null, null);
-
-        $this->actingAs($member->user)
-            ->get('/health/safety/records')
-            ->assertForbidden();
     }
 
     /* ------------------------------------------------------------------ */

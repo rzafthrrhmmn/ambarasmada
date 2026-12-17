@@ -21,8 +21,9 @@ class AssessmentController extends Controller
             ->with(['member.user', 'assessor'])
             ->orderByDesc('created_at');
 
-        if ($request->string('periode')->isNotEmpty()) {
-            $query->where('periode', $request->string('periode'));
+        $periodeValue = $request->string('periode');
+        if ($periodeValue->isNotEmpty()) {
+            $query->where('periode', $periodeValue->toString());
         }
 
         $assessments = $query->paginate(15)->withQueryString();

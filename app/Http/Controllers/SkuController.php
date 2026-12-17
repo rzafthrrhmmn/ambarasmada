@@ -32,8 +32,9 @@ class SkuController extends Controller
             $query->where('member_id', $member->id);
         }
 
-        if ($request->string('status')->isNotEmpty()) {
-            $query->where('status', $request->string('status'));
+        $statusValue = $request->string('status');
+        if ($statusValue->isNotEmpty()) {
+            $query->where('status', $statusValue->toString());
         }
 
         $submissions = $query->paginate(20)->withQueryString();

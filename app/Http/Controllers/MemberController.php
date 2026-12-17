@@ -100,7 +100,7 @@ class MemberController extends Controller
                 'username' => $nta,
                 'password' => Hash::make($data['password']),
                 'role' => 'Anggota',
-                'is_active' => true,
+                'is_active' => DB::raw('true'),
                 'status' => 'approved',
                 // Tanpa email, akun tidak bisa melakukan verifikasi email dan
                 // akan terjebak di halaman verifikasi. Tandai sudah terverifikasi.

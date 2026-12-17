@@ -1,0 +1,311 @@
+=== PAGE 33 ===
+25 
+ 
+ 
+ Sesuai/Gagal, 1 = Sesuai/Berhasil), sedangkan Skala Likert 1 –5 (1 = Sangat Tidak 
+Setuju s.d. 5 = Sangat Setuju) digunakan untuk penilaian bertingkat/persepsi.  
+ 
+Tabel 3. 3 Kisi-Kisi Pengujian Kualitas Sistem (ISO/IEC 25010:2023)  
+Karakteristik  
+(ISO/IEC  
+25010:2023)  Sub-Karakteristik  & Fokus  Pengujia n Teknik  & 
+Skala  
+Penilaian  
+Functional  
+Suitability  Functional  Completeness  (kelengkapan  
+modul  inti: keanggotaan,  presensi  QR, 
+verifikasi  SKU/SKK,  laporan);  Functional  
+Correctness  (ketepatan  perhitungan  
+rekapitulasi  dan sinkronisasi  data lokal  ke 
+server);  Functional  Appropriateness  
+(kesesuaian  alur kerja  dalam  memangkas  
+proses  manual)  Black  Box 
+Testing  (Skala  
+Guttman  0–1) 
+oleh Validator  
+Sistem  
+Usability  
+(Interaction  
+Capability ) Learnability  (kejelasan  menu  dan 
+navigasi);  Operability  (kepraktisan  
+presensi,  verifikasi  SKU/SKK,  dan ekspor  
+data);  User  Error  Protection  (pencegahan  
+duplikasi/kesalahan  input  dan kejelasan  
+pesan  konfirmasi);  User  Interface  
+Aesthetics  & Satisf action  (kenyamanan  tata 
+letak  seluler,  responsivitas  offline -first, dan 
+kepuasan  pengguna)  Skenario  Black  
+Box & Angket  
+Likert  1–5 
+(Pengurus,  
+Pembina,  
+Anggota)  
+Security  Confidentiality  & Access  Control  
+(pembatasan  hak akses  sesuai  peran  
+RBAC ); Integrity  (validasi  data input  dan 
+pencegahan  duplikasi/manipulasi  saat 
+sinkronisasi  offline -online ); Authenticity  & 
+Accountability  (keamanan  autentikasi  sesi 
+dan pencatatan  riwayat  verifikasi)  Black  Box 
+Security  
+Scenario  
+(Skala  
+Guttman  0–1) 
+& Validasi  
+Ahli Sistem  
+ 
+G. Validitas  dan Reliabilitas Instrumen  
+1. Uji validitas  
+Uji validitas dilakukan untuk memastikan bahwa instrumen penelitian 
+mampu mengukur indikator dan variabel yang diteliti secara tepat melalui dua 
+tahap:  
+ 
+ 
+
+=== PAGE 34 ===
+26 
+ 
+ 
+ a. Validitas isi (content validity /expert judgment ) 
+Validasi isi dilakukan oleh empat orang validator ahli yang terdiri atas dua 
+validator ahli media/sistem (dosen/praktisi dari Jurusan Teknik Informatika dan 
+Komputer Fakultas Teknik Universitas Negeri Makassar/JTIK FT UNM) dan dua 
+validator ahli m ateri kepramukaan (pembina berpengalaman). Penilaian ahli 
+difokuskan pada tiga aspek utama, yaitu aspek petunjuk penggunaan, aspek 
+isi/materi, dan aspek bahasa. Setiap butir instrumen dinilai menggunakan skala 
+Likert 1 –5. Data hasil penilaian ahli dianalis is menggunakan rumus persentase rata -
+rata kelayakan ( P): 
+𝑃=𝛴𝑥
+𝛴𝑥𝑖×100%    (3. 1) 
+Keterangan:  
+𝑃 = Persentase validitas/kelayakan (%)  
+Σ𝑥 = Jumlah total skor penilaian dari validator  
+Σ 𝑥𝑖= Jumlah skor maksimal ideal  
+Instrumen dinyatakan valid dan layak digunakan apabila mencapai 
+persentase kelayakan minimal pada kategori valid (>60% ). Butir instrumen yang 
+memperoleh catatan atau masukan perbaikan dari validator akan direvisi terlebih 
+dahulu sebelum diujicobakan.  
+ 
+b. Validitas konstruk ( empirical validity ) 
+Setelah instrumen dinyatakan valid secara teoretis oleh para ahli, uji coba 
+instru men ( try-out) akan dilakukan kepada responden di luar sampel utama. Hasil 
+uji coba dianalisis menggunakan korelasi Product Moment  dari Karl Pearson pada 
+perangkat lunak SPSS. Butir pernyataan dinyatakan valid apabila nilai 𝑟hitung >
+𝑟tabel pada tingkat sig nifikansi 5%. 
+ 
+2. Uji reliabilitas  
+Uji reliabilitas instrumen dilakukan untuk mengetahui tingkat konsistensi 
+dan keandalan instrumen penelitian dalam mengukur variabel yang diteliti. Untuk 
+
+=== PAGE 35 ===
+27 
+ 
+ 
+ menentukan reliabilitas instrumen penelitian, penulis menggunakan koefisien 
+Cronbach's Alpha sebagai u kuran. Penggunaan koefisien ini bertujuan untuk 
+mengetahui tingkat konsistensi internal antarbutir pernyataan dalam instrumen 
+Dalam proses penilaian reliabilitas, penulis merujuk pada rumus sebagai berikut:  
+𝑟𝑖=(𝑛
+𝑛−1)(1−∑𝜎𝑡2
+𝜎𝑡2)  (3. 2) 
+Keterangan : 
+𝑟𝑖 = Nilai reabilitas instrumen  
+𝑛 = Jumlah butir pernyataan yang diuji  
+∑𝜎𝑡2 = Jumlah varians s kor tiap butir  
+𝜎𝑡2 = Varians total  
+Prosedur perhitungan reliabilitas akan dibantu menggunakan perangkat 
+lunak SPSS melalui menu Reliability Analysis . Kriteria tingkat reliabilitas 
+instrumen dievaluasi berdasarkan kriteria pada Tabel 3.4  berikut:  
+Tabel 3. 4 Kategor i Hasil Uji Reabilitas Instrumen  
+Rentang  Tingkat Reabilitas  
+0.80-1.00 Sangat Tinggi  
+0.60-0.80 Tinggi  
+0.40-0.60 Cukup Tinggi  
+0.20-0.40 Rendah  
+0.00-0.20 Sangat Rendah  
+ 
+Instrumen penelitian dinyatakan reliabel dan dapat dipergunakan untuk 
+pengumpulan data penelitian di lapangan apabila nilai Cronbach's Alpha  yang 
+diperoleh minimal sebesar 0,60 (kategori Tinggi ). 
+ 
+H. Teknik  Analisis  Data  
+Analisis data merupakan proses penting dalam penelitian yang bertujuan 
+untuk mengolah, menafsirkan, serta menarik kesimpulan dari data yang telah 
+dikumpulkan. Pada penelitian ini, analisis data dilakukan untuk menilai kelayakan 
+sistem, kualitas perangkat l unak Progressive Web App  (PWA) Sistem Digital 
+Kepramukaan, serta efisiensi waktu operasional Ambalan SMAN 2 Maros.  
+
+=== PAGE 36 ===
+28 
+ 
+ 
+ Analisis data dilakukan berdasarkan instrumen penelitian yang digunakan, 
+yaitu instrumen pengujian kelayakan sistem (oleh dosen/ahli), instr umen pengujian 
+kualitas perangkat lunak ( Functional Suitability  oleh dosen/ahli dan Usability  oleh 
+pengurus/pembina/anggota Ambalan), serta instrumen pengukuran durasi waktu 
+operasional. Karena instrumen berbeda dalam subjek dan jumlah responden, maka 
+teknik analisis yang digunakan juga disesuaikan.  
+ 
+1. Analisis pengujian kelayakan sistem  
+Data dari instrumen pengujian kelayakan sistem diperoleh melalui 
+kuesioner dengan skala Likert 1 –5. Analisis dilakukan secara deskriptif kuantitatif, 
+dengan menghitung skor rata-rata dari setiap aspek (kemanfaatan, kemudahan 
+penggunaan, kelengkapan fungsi).  
+Rumus skor rata -rata:  
+𝑋̅=∑𝑋
+𝑁  (3. 3) 
+Keterangan : 
+a. 𝑋̅ = skor rata -rata  
+b. ∑𝑋 = jumlah skor yang diperoleh  
+c. 𝑁 = jumlah responden  
+Tabel 3. 5 Kategori Interval Kelayakan Sistem  
+Interval Skor Rata -rata Kategori  
+1,00 – 1,80 Sangat Tidak Layak  
+1,81 – 2,60 Tidak Layak  
+2,61 – 3,40 Cukup Layak  
+3,41 – 4,20 Layak  
+4,21 – 5,00 Sangat Layak  
+ 
+2. Analisis pengujian functional suitability  
+Instrumen functional suitability  menggunakan skala Guttman. Analisis 
+dilakukan dengan menghitung persentase pencapaian tiap aspek ( functional 
+completeness, functional correctness, functional appropriateness ). Rumus 
+persentase pencapaian:  
+
+=== PAGE 37 ===
+29 
+ 
+ 
+ 𝑃=𝑓
+𝑁×100%   (3. 4) 
+Keterangan:  
+a. 𝑃 = persentase pencapaian  
+b. 𝑓 = jumlah jawaban "Ya"  
+c. 𝑁 = jumlah total item  
+ 
+Tabel 3. 6 Kategori Persentase Functional Suitability  
+Persentase (%)  Kategori  
+0 – 20 Sangat Buruk  
+21 – 40 Buruk  
+41 – 60 Cukup  
+61 – 80 Baik  
+81 – 100 Sangat Baik  
+ 
+3. Analisis pengujian usability  
+Instrumen usability  digunakan untuk menilai sejauh mana aplikasi PWA 
+Sistem Digital Kepramukaan praktis digunakan oleh pengurus, pembina, dan 
+anggota Ambalan SMAN 2 Maros, khususnya dari aspek kemudahan penggunaan 
+(ease of use ), kemudahan dipelajari ( ease of learning ), dan k epuasan pengguna 
+(user satisfaction ). 
+Data usability  diperoleh melalui kuesioner dengan skala Likert 1 –5 yang 
+diberikan kepada pengguna. Analisis dilakukan secara deskriptif kuantitatif dengan 
+menghitung skor rata -rata dari setiap aspek.  Rumus perhitungan rata-rata: 
+𝑋̅=∑𝑋
+𝑁  (3. 5) 
+Keterangan : 
+a. 𝑋̅ = skor rata -rata  
+b. ∑𝑋 = jumlah skor yang diperoleh  
+c. 𝑁 = jumlah responden  
+Hasil rata -rata dari perhitungan tersebut kemudian dikategorikan ke dalam 
+interval penilaian pada Tabel 3.7 sebagai berikut :  
+Tabel 3. 7 Kategori Interval Usability  
+
+=== PAGE 38 ===
+30 
+ 
+ 
+ Interval Skor Rata -rata Kategori  
+1,00 – 1,80 Sangat Tidak Baik  
+1,81 – 2,60 Tidak Baik  
+2,61 – 3,40 Cukup Baik  
+3,41 – 4,20 Baik  
+4,21 – 5,00 Sangat Baik  
+ 
+4. Analisis pengujian efisiensi waktu operasional  
+Instrumen efisiensi waktu digunakan untuk mengukur sejauh mana 
+penggunaan PWA Sistem Digital Kepramukaan mampu mereduksi inefisiensi 
+operasional tata kelola Ambalan SMAN 2 Maros. Analisis ini mengomparasikan 
+rata-rata waktu yang dibutuhkan pada proses operasional sebelum penerapan sistem 
+(pre-test) dan sesudah penerapan sistem ( post-test). Rumus perhitungan Persentase 
+Efisiensi Waktu (𝑃𝐸𝑊 ):  
+𝑃𝐸𝑊 =𝑇sebelum −𝑇sesudah
+𝑇sebelum×100%   (3. 6) 
+Keterangan : 
+a. 𝑃𝐸𝑊  = Persentase Efisiensi Waktu (%)  
+b. 𝑇sebelum  = rata -rata waktu operasional manual ( pre-test)  
+c. 𝑇sesudah  = rata -rata waktu operasional berbasis PWA ( post-test)  
+Hasil persentase efisiensi waktu kemudian dikate gorikan ke dalam interval 
+penilaian efisiensi sebagai berikut:  
+Tabel 3. 8 Kategori Interval Efisiensi Waktu Operasional  
+Persentase Efisiensi (PEW)  Kategori  
+0% – 20% Kurang Efisien  
+21% – 40% Cukup Efisien  
+41% – 70% Efisien  
+71% – 100%  Sangat Efisien  
+ 
+
+=== PAGE 39 ===
+31 
+ 
+ 
+ 5. Analisis Uji Statistik  
+Untuk menguji signifikansi perbedaan durasi waktu operasional sebelum 
+(pre-test) dan sesudah ( post-test) penerapan sistem PWA secara statistik, dilakukan 
+pengujian berbantuan perangkat lunak SPSS dengan alur sebagai berikut:  
+a. Uji Normalitas  
+Menggunakan uji Shapiro -Wilk (sesuai untuk ukuran sampel kecil, 𝑛 <
+ 50, seperti kelompok pengurus) pada taraf signifikansi α= 0,05. Data dinyatakan 
+berdistribusi normal jika nilai signifikansi (𝑝−𝑣𝑎𝑙𝑢 𝑒)> 0,05. 
+b. Uji Beda Berpasangan ( Pre-Test vs. Post-Test) 
+Jika data berdistribusi normal digunakan uji parametrik Paired Sample t-
+Test; apabila data tidak berdistribusi normal digunakan uji non -parametrik 
+Wilcoxon Signed -Rank Test, pada taraf signifikansi α= 0,05. Perbedaan 
+dinyatakan signifikan secara statistik jika nilai Sig. (2 -tailed)  < 0,05. 
+ 
+I. Prosedur Penelitian  
+Prosedur peneli tian ini menerapkan Model Pengembangan Waterfall 
+(System Development Life Cycle  - SDLC). Metode Waterfall dipilih karena 
+menawarkan alur kerja sekuensial yang terstruktur, sistematis, dan disiplin, di mana 
+setiap tahapan harus diselesaikan secara menyeluru h sebelum melangkah ke tahap 
+berikutnya (Aldi, 2022; Anjaya & Tanwijaya, 2025; Halim & Tanwijaya, 2025; 
+Herawati et al., 2021; Lontaan & Sinadia, 2024; Saravanos & Curinga, 2023; Ziky 
+et al., 2025). Pendekatan ini menunjukkan efisiensi tertinggi apabila 
+diimplementasikan pada proyek rekayasa perangkat lunak yang seluruh cakupan 
+dan spesifikasi teknisnya dapat didefinisikan secara eksplisit sejak awal 
+(Pargaonkar, 2023; Saravanos & Curinga, 2023).  
+Penggunaan model Waterfall  dipilih karena seluruh kebutuhan utama 
+operasional organisasi berdasarkan gambaran kondisi awal pada Latar Belakang 
+mulai dari tata kelola administrasi keanggotaan, rekapitulasi presensi latihan 
+berbasis QR Code, verifikasi bertingkat Syarat Kecakapan Umu m (SKU) dan 
+
+=== PAGE 40 ===
+32 
+ 
+ 
+ Syarat Kecakapan Khusus (SKK), penyediaan dashboard sesuai peran, hingga 
+skema offline -first berbasis Service Worker , Cache Storage , dan penyimpanan lokal 
+dapat dipetakan secara terstruktur pada tahap awal pengembangan; sementara 
+modul lain sep erti pengelolaan inventaris perlengkapan tetap diakomodasi dalam 
+kerangka ekosistem dan/atau pengembangan lanjutan (Fibrian et al., 2026; 
+Petcharat & Sutthirak, 2024).  
+Prosedur pengembangan PWA Kepramukaan ini mengadopsi 5 tahapan 
+berurutan Waterfall, di m ana luaran ( output ) dari suatu tingkatan dimanfaatkan 
+sebagai masukan ( input ) bagi fase berikutnya, sekaligus mewajibkan adanya 
+evaluasi berkala sebelum melangkah ke tahap baru (Liu & Badarch, 2023; Ziky et 
+al., 2025). Kelima fase tersebut meliputi: Requir ements Analysis , System Design , 
+Implementation , Integration & Testing , serta Operation & Maintenance  
+(Pargaonkar, 2023; Saravanos & Curinga, 2023).  
+ 
+Gambar 3. 1 Tahapan Metode Waterfall ( Pargaonkar, 2023 ) 
+ 
+Langkah -langkah operasional prosedur penelitian berdasarkan tahapan 
+metode Waterfall diuraikan sebagai berikut:  
+ 
+1. Requirements analysis  (analisis kebutuhan)  
+a. Elisitas masalah & analisis inefisiensi  
+Pada tahap ini, pendalaman dilakukan terhadap permasalahan operasional 
+di Ambalan SMAN 2 Maros sebagaimana diuraikan pada Latar Belakang  seperti 
+alur pencatatan presensi, proses verifikasi SKU/SKK, serta pengelolaan arsip/data  
+guna merinci kebutuhan fungsional dan nonfung sional sistem sebelum masuk ke 
+tahap perancangan (Elakya, 2025; Oktaviane & Rukhviyanti, 2026).  
+

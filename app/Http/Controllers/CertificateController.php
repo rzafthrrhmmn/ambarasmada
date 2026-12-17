@@ -23,11 +23,13 @@ class CertificateController extends Controller
             ->with(['member', 'issuedBy'])
             ->orderByDesc('tanggal_diterbitkan');
 
-        if ($request->string('jenis')->isNotEmpty()) {
-            $query->where('jenis', $request->string('jenis'));
+        $jenisValue = $request->string('jenis');
+        if ($jenisValue->isNotEmpty()) {
+            $query->where('jenis', $jenisValue->toString());
         }
-        if ($request->string('status')->isNotEmpty()) {
-            $query->where('status', $request->string('status'));
+        $statusValue = $request->string('status');
+        if ($statusValue->isNotEmpty()) {
+            $query->where('status', $statusValue->toString());
         }
 
         $certificates = $query->paginate(15)->withQueryString();

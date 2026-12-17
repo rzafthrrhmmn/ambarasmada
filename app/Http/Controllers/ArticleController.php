@@ -19,8 +19,9 @@ class ArticleController extends Controller
             ->where('is_published', true)
             ->orderByDesc('created_at');
 
-        if ($request->string('kategori')->isNotEmpty()) {
-            $query->where('kategori', $request->string('kategori'));
+        $kategoriValue = $request->string('kategori');
+        if ($kategoriValue->isNotEmpty()) {
+            $query->where('kategori', $kategoriValue->toString());
         }
 
         $user = $request->user();
@@ -133,8 +134,9 @@ class ArticleController extends Controller
             ->where('is_published', true)
             ->orderByDesc('created_at');
 
-        if ($request->string('kategori')->isNotEmpty()) {
-            $query->where('kategori', $request->string('kategori'));
+        $kategoriValue = $request->string('kategori');
+        if ($kategoriValue->isNotEmpty()) {
+            $query->where('kategori', $kategoriValue->toString());
         }
 
         $articles = $query->paginate(15)->withQueryString();

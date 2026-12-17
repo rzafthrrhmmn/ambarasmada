@@ -1,0 +1,782 @@
+=== PAGE 17 ===
+9 
+ 
+ 
+ maraknya kesalahan input data, dan keterlambatan penyusunan laporan merupakan 
+akibat langsung dari penggunaan dokumen cetak ( paper -based ) serta penyimpanan 
+berkas yang tidak terintegras i (Elakya, 2025; Lindsay & Lytle, 2022; Oktaviane & 
+Rukhviyanti, 2026). Pada tingkat kwartir maupun gugus depan, proses manual 
+memperlambat arus informasi, menyulitkan pemantauan kegiatan real-time, dan 
+melemahkan akuntabilitas laporan (Vadia et al., 2024) . 
+Masalah ini diperparah oleh fenomena duplikasi data yang merusak kualitas 
+informasi, menyulitkan proses verifikasi, serta berpotensi memicu pengambilan 
+keputusan yang keliru akibat pencatatan terpisah oleh banyak pihak (Agarwaal, 
+2024; Steinkamp et al., 2022). Khusus pada fungsi presensi, pencatatan 
+konvensional berdampak pada kelambatan pelaporan, tingginya risiko manipulasi, 
+minimnya pemantauan real-time, dan besarnya beban administratif pengurus 
+(Andika et al., 2026; Anbumani et al., 2026; Kamila et al ., 2024; Nasiruddin & 
+Kurniawan, 2026; Ngantung & Sihotang, 2026). Selain itu, sulitnya melacak 
+kembali arsip kertas yang tersimpan secara terpisah memicu kerentanan nyata 
+terhadap kerusakan dokumen maupun kehilangan data penting organisasi (Elakya, 
+2025; Jhaveri et al., 2026; Oktaviane & Rukhviyanti, 2026).  
+Sebaliknya, efisiensi operasional dapat ditingkatkan secara signifikan 
+melalui penyederhanaan alur kerja digital yang menghapus entri berulang dan 
+mempercepat proses konsolidasi data (E., 2025). Pengali han ini terbukti mampu 
+memangkas tahapan pemrosesan dokumen sebesar 88 –97%, menghemat hingga 
+19,3 jam kerja per minggu, serta mempercepat durasi penyelesaian tugas dari yang 
+semula memakan waktu 1 –2 jam menjadi kurang dari 5 menit (Anbumani et al., 
+2026; J haveri et al., 2026; Lindsay & Lytle, 2022). Penerapan integrasi data real-
+time, mekanisme validasi otomatis, dan penyediaan dashboard  terpusat 
+memperkuat akurasi, transparansi, serta koordinasi antar -pengurus melalui 
+percepatan rekapitulasi data dari tuju h hari menjadi tiga hari, penekanan tingkat 
+kesalahan hingga di atas 60%, serta ketersediaan akses laporan secara instan 
+(Kamila et al., 2024; Oktaviane & Rukhviyanti, 2026).  
+ 
+
+=== PAGE 18 ===
+10 
+ 
+ 
+ 6. Manajemen  Administrasi  dan Tata  Kelola  Ambalan  Penegak  
+Manajemen administrasi Ambalan mencakup pengelolaan keanggotaan, 
+presensi latihan rutin, pencatatan/verifikasi Syarat Kecakapan Umum (SKU) dan 
+Syarat Kecakapan Khusus (SKK), pengelolaan inventaris perlengkapan, pencatatan 
+keuangan, notulen rapat, persuratan, jurnal harian, hingga program kerja tahunan 
+(Kahfi, 2022).  Pengelolaan administrasi ini tidak dapat dijalankan secara 
+individual, melainkan memerlukan sinergi terstruktur antara Majelis Pembimbing 
+Gugusdepan (Mabigus), Pembina Pramuka, dan Dewan Ambalan (Kahfi, 2 022). 
+Tata kelola program yang efektif bertumpu pada perencanaan sistematis, 
+pembagian tanggung jawab yang transparan, pengawasan langsung, serta pelaporan 
+akuntabilitas secara berkala (Rokimin & Ubaedullah, 2025).  
+ 
+7. Digitalisasi  Tata  Kelola  Organisasi  Non-Profit/Pendidikan  
+Digitalisasi tata kelola pada organisasi pendidikan dan non -profit tidak 
+sekadar dipahami sebagai adopsi teknologi semata, melainkan integrasi antara 
+proses bisnis, sumber daya manusia, dan sistem informasi. Studi digital governance  
+menun jukkan bahwa transformasi yang berhasil menuntut modernisasi alur kerja, 
+adaptasi organisasi, dan integrasi teknologi untuk meningkatkan efektivitas 
+kelembagaan, konsistensi data, kualitas layanan, dan pengambilan keputusan 
+berbasis data (Mujahidin et al.,  2026). Dalam organisasi publik dan pendidikan, 
+digital governance  bertindak sebagai mekanisme kontrol, koordinasi, insentif, dan 
+kepercayaan dalam jaringan pertukaran berbasis data, sehingga rancangan sistem 
+harus mempertimbangkan efisiensi, tanggung jawa b, keterbukaan, serta keandalan 
+teknologi (Hanisch et al., 2023).  
+ 
+8. Konsep  Ekosistem  Digital  
+Ekosistem  digital  adalah  lingkungan  yang  terdiri  atas aktor,  aturan,  
+infrastruktur,  aliran  informasi,  dan interaksi  yang  saling  bergantung  dalam  
+mendukung  tata kelola  digital.  Pada  konteks  pendidikan,  kerangka  ekosistem  digital  
+menempatkan  konteks  eksterna l, sistem  internal,  dan efek interaksi  sebagai  tiga 
+dimensi  utama  yang  membentuk  peluang,  batasan,  dan hasil  governance  (Pei & Li, 
+
+=== PAGE 19 ===
+11 
+ 
+ 
+ 2026).  Studi  lain menunjukkan  bahwa  ekosistem  digital  pendidikan  juga 
+memunculkan  ketegangan  tata kelola  terkait  keterbukaan,  inklusi  digital,  tanggung  
+jawab  organisasi,  aturan,  penegakan,  dan relasi  aktor  publik -swasta,  sehingga  
+keberhasilan  ekosistem  menuntut  visi yang  koheren  dan kapasitas  orkestrasi  yang  
+memadai  (Degen  et al., 2025).  
+ 
+9. Arsitektur  Sistem  Digital  Kepramukaan  Terintegrasi  
+Pemanfaatan teknologi digital yang terintegrasi terbukti mengoptimalkan 
+tata kelola Ambalan Penegak di sekolah menengah. Pengalihan ke sistem modern 
+ampuh menyelesaikan persoalan administrasi konvensional, khususnya terkait 
+kelemahan pengawasan real-time, kelambatan laporan, kesalahan penginputan 
+data, serta risiko kerahasiaan dan keamanan data (Budisantoso et al., 2025; 
+Herdiyanto & Lukman, 2022). Melalui aplikasi web/mobile terpadu, basis data 
+anggota, agenda kerja, hingga laporan keuangan dapa t terkelola secara terpusat dan 
+aman. Penerapan Role-Based Access Control  (RBAC) yang diklasifikasikan 
+berdasarkan hierarki pengguna (Admin/Pengurus, Pembina, Anggota, dan Alumni) 
+memberikan kontribusi substansial terhadap keteraturan workflow  operasional dan 
+transparansi administrasi (Belarmino & Dallilo, 2025; Budisantoso et al., 2025; 
+Herdiyanto & Lukman, 2022; Sriyani et al., 2022).  
+Ekosistem digital kepramukaan ini dirancang untuk menunjang operasional 
+melalui integrasi e -learning materi kepramukaan, v erifikasi presensi berbasis QR 
+Code/geotagged, pencatatan inventarisasi, rekam jejak kegiatan, serta mekanisme 
+verifikasi bertingkat SKU/SKK (Hodijah et al., 2026; Nurmalia et al., 2022; 
+Rizqiati, 2025; Solihin et al., 2024; Sriyani et al., 2022; Stavrev &  Dyankov, 2022; 
+Yusrina et al., 2024). Penerapan teknologi inovatif seperti mitigasi bencana berbasis 
+GeoWeb atau aplikasi kepramukaan interaktif memperluas jangkauan 
+pembelajaran nonformal (Bachri, 2023; Mandigma & Fabregas, 2026). Bukti 
+empiris menunjukk an bahwa implementasi platform digital kepramukaan 
+menghasilkan tingkat kepuasan pengguna hingga 90%, skor kelayakan 81,74%, 
+kualitas media 91,7%, dan akurasi evaluasi keterampilan sebesar 95,3% (Solihin et 
+al., 2024). Namun, keberlanjutan sistem membutuhk an dukungan ekosistem yang 
+
+=== PAGE 20 ===
+12 
+ 
+ 
+ matang, termasuk pelatihan berkala, desain antarmuka yang intuitif, keandalan 
+infrastruktur, serta fleksibilitas aksesibilitas mobile dengan kerangka manajemen 
+PDCA ( Plan -Do-Check -Act) (Gurung et al., 2021; Solihin et al., 2024).  
+ 
+10. Konsep  dan Karakteristik  Progressive  Web  App 
+Progressive Web App (PWA) merupakan pendekatan arsitektur web 
+modern yang mengombinasikan fleksibilitas peramban ( browser ) untuk 
+menghadirkan kenyamanan dan kepraktisan penggunaan setara aplikasi native , 
+tanpa  membebani pengguna dengan prosedur pengunduhan dan instalasi toko 
+aplikasi yang rumit (Cherukuri, 2024; Haryanto & Elsi, 2021; Hudianti et al., 2023; 
+Petcharat & Sutthirak, 2024). PWA berjalan secara cross -platform  pada perangkat 
+seluler dan desktop melal ui satu basis kode web ( single codebase ), sehingga 
+mengurangi fragmentasi pengembangan di berbagai sistem operasi (Cherukuri, 
+2024; Petcharat & Sutthirak, 2024).  
+Berbeda dengan aplikasi web konvensional yang umumnya memuat 
+halaman dan aset secara langsung melalui permintaan jaringan ke server saat 
+diakses  sehingga rentan melambat atau gagal memuat ketika koneksi internet tidak 
+stabil atau terputus pada kegiatan lapangan PWA melakukan caching  aset 
+antarmuka maupun konten tertentu terlebih dahulu melalui Service Worker  dan 
+Cache Storage . Berkat pre-caching  serta dukungan penyimpanan lokal tersebut, 
+PWA tetap dapat menampilkan antarmuka yang telah di -cache  saat kondisi offline  
+dan menyinkronkan data ketika koneksi jaringan kembali tersedia, sedangkan web 
+konven sional tidak melakukan caching  konten secara terstruktur untuk mode offline  
+dan sangat bergantung pada koneksi jaringan aktif saat halaman dibuka.  
+ 
+11. Komponen  Utama  PWA  (Service  Worker,  Web  App Manifest,  Cache  
+Storage)  
+Komponen utama PWA dalam korpus ini adalah service worker, web app 
+manifest, dan pengelolaan cache (Hudianti et al., 2023; Haryanto & Elsi, 2021). 
+Service worker mengatur request dan response, mendukung strategi cache, serta 
+memungkinkan aplikasi tetap cep at dan tetap berjalan saat offline (Hudianti et al., 
+
+=== PAGE 21 ===
+13 
+ 
+ 
+ 2023; Haryanto & Elsi, 2021). Karena itu, PWA dapat mempertahankan tampilan 
+dan akses seperti penggunaan terakhir saat koneksi lambat atau tidak stabil 
+(Haryanto & Elsi, 2021).  
+ 
+12. Perbandingan Model Pengembangan Perangkat Lunak ( Waterfall , 
+Prototype , dan Spiral ) 
+Dalam rekayasa perangkat lunak, pemilihan model pengembangan 
+(Software Development Life Cycle /SDLC) bergantung pada kejelasan kebutuhan 
+awal, kebutuhan iterasi atau umpan balik pengguna, serta  tingkat risiko teknis 
+sistem, sehingga tiga model yang umum dikaji sebagai bahan perbandingan adalah 
+Waterfall , Prototype , dan Spiral . Model Waterfall  menerapkan alur kerja sekuensial 
+berurutan mulai dari analisis kebutuhan hingga pemeliharaan dengan doku mentasi 
+serta pengawasan berjenjang yang sistematis dan efisien bila kebutuhan sudah 
+terdefinisi jelas sejak awal, namun kurang fleksibel jika kebutuhan antarmuka atau 
+alur interaksi baru terlihat setelah sistem dicobakan (Herawati et al., 2021; 
+Mujahidin et al., 2026; Pargaonkar, 2023; Rokimin & Ubaedullah, 2025; Saravanos 
+& Curinga, 2023). Sebaliknya, model Prototype  membangun purwarupa secara 
+cepat untuk memvisualisasikan alur kerja dan antarmuka kepada pengguna atau 
+validator sebelum pengembangan penuh maupun finalisasi sehingga memperjelas 
+ekspektasi sejak dini, tetapi berisiko memicu siklus revisi berulang apabila ruang 
+lingkupnya tidak dibatasi. Sementara itu, model Spiral  memadukan pendekatan 
+iteratif dengan pengendalian bertahap berbasis analisis ri siko pada setiap putaran 
+sehingga unggul dalam mengelola risiko teknis pada sistem yang kompleks, namun 
+relatif lebih kompleks dalam pengelolaan tahapan untuk pengembangan berskala 
+organisasi sekolah dengan waktu terbatas.  
+ 
+B. Hasil  Penel itian  Terdahulu  
+Penge mbangan  aplikasi  berbasis  PWA  dan penerapan  model  Waterfall  telah  
+diteliti  dalam  berbagai  konteks  untuk  meningkatkan  efisiensi  operasional,  
+manajemen,  dan media  pembelajaran.  Tabel  berikut  menyajikan  ringkasan  16 
+
+=== PAGE 22 ===
+14 
+ 
+ 
+ literatur  relevan  terbitan  tahun  2021 hingga  2026  yang  menjadi  acuan  dalam  
+penelitian  ini:  
+Tabel 2. 1 Pemetaan  Penelitian  Terdahulu  yang  Relevan  
+“Enhancing the Efficiency of Internship Management through the 
+Implementation of Progressive Web App”  (Petcharat & Sutthirak, 2024)  
+Metode 
+Utama  Kelebihan  Kekurangan  Persama
+an Perbedaan  
+PWA 
+SDLC & 
+System 
+Evaluation  Mampu 
+membuktikan 
+efisiensi 
+pengelolaan 
+kegiatan dan 
+aksesibilitas 
+melalui 
+teknologi 
+PWA.  Domain 
+penerapan 
+adalah magang, 
+bukan kegiatan 
+organisasi 
+kepramukaan 
+(outdoor ). Menerapk
+an 
+arsitektur 
+Progressi
+ve Web 
+Apps  
+(PWA) 
+untuk 
+meningka
+tkan 
+efisiensi 
+dan 
+aksesibilit
+as 
+pengelola
+an sistem.  Berfokus pada 
+manajemen 
+magang, 
+sedangkan 
+penelitian ini 
+berfokus pada 
+lingkungan 
+organisasi 
+kepramukaan 
+sekolah.  
+“A comprehensive review of Progressive Web Apps: Bridging the gap between 
+web and native experiences”  (Srinivas Lingolu & Dobbala, 2022)  
+Metode 
+Utama  Kelebihan  Kekurangan  Persama
+an Perbedaan  
+Comprehe
+nsive 
+Literature 
+Review  Memberikan 
+fondasi teknis 
+yang kuat 
+mengenai 
+kapabilitas 
+offline -first dan 
+service worker  
+PWA.  Pembahasan 
+masih bersifat 
+konseptual dan 
+belum diuji 
+langsung pada 
+kasus 
+operasional 
+organisasi.  Menganal
+isis dan 
+memanfa
+atkan 
+kapabilita
+s teknis 
+PWA 
+(service 
+worker, 
+offline 
+access , 
+dan 
+responsivi
+tas). 
+  Berbentuk studi 
+literatur 
+konseptual, 
+sementara 
+penelitian ini 
+berupa 
+implementasi 
+dan pengujian 
+sistem 
+operasional 
+secara langsung.  
+
+=== PAGE 23 ===
+15 
+ 
+ 
+ “Sistem Informasi Pramuka Berbasis Website  Menggunakan Rational 
+Unified Process ” (Herdiyanto & Lukman, 2022)  
+Metode 
+Utama  Kelebihan  Kekurangan  Persama
+an Perbedaan  
+Rational 
+Unified 
+Process 
+(RUP)  Menghasilkan 
+sistem web 
+yang relevan 
+secara 
+langsung 
+dengan tata 
+kelola 
+informasi 
+kepramukaan.  Masih berupa 
+web 
+konvensional 
+(belum offline -
+first/PWA) dan 
+tidak mengukur 
+kuantifikasi 
+reduksi 
+inefisiensi 
+operasional.  Membang
+un sistem 
+berbasis 
+web yang 
+berfokus 
+pada tata 
+kelola 
+informasi 
+dan 
+kegiatan 
+organisasi 
+Pramuka.   Menggunakan 
+web 
+konvensional 
+dan metode 
+RUP, sedangkan 
+penelitian ini 
+menerapkan 
+PWA berbasis 
+offline -first 
+dengan metode  
+Waterfall.  
+ 
+ 
+  
+“Pengembangan Sistem Sumber Belajar Terbuka Melalui E -Gudep Pada 
+Latihan Pramuka Di SMKN 4 Bojonegoro” (Sriyani et al., 2022)  
+Metode 
+Utama  Kelebihan  Kekurangan  Persama
+an Perbedaan  
+Research 
+and 
+Developm
+ent (R&D)  Berhasil 
+menghubungka
+n teknologi 
+sistem 
+informasi 
+dengan 
+lingkungan 
+latihan 
+kepramukaan 
+sekolah.  Belum 
+memanfaatkan 
+kapabilitas 
+offline -first 
+PWA untuk 
+kondisi outdoor  
+dan belum 
+berfo kus pada 
+reduksi 
+inefisiensi 
+administrasi/ope
+rasional 
+ambalan.  Menerapk
+an sistem 
+informasi 
+untuk 
+menduku
+ng 
+kegiatan 
+dan media 
+pembelaja
+ran 
+Pramuka 
+di 
+lingkunga
+n sekolah.  
+ 
+ 
+ 
+ 
+  Berfokus pada 
+penyediaan 
+sumber belajar 
+(R&D) berbasis 
+web biasa, 
+sedangkan 
+penelitian ini 
+berfokus pada 
+otomasi 
+administrasi/ope
+rasional ambalan 
+berbasis PWA.  
+
+=== PAGE 24 ===
+16 
+ 
+ 
+ “Optimalisasi Pengelolaan Media Informasi Di Organisasi Pramuka Man 2 
+Banyuma s” (Andhita et al., 2022)  
+Metode 
+Utama  Kelebihan  Kekurangan  Persama
+an Perbedaan  
+Pengabdia
+n 
+Masyarak
+at 
+(Communi
+ty Service)  Sangat relevan 
+dengan 
+permasalahan 
+nyata 
+pengelolaan 
+komunikasi/inf
+ormasi dalam 
+organisasi 
+pramuka 
+sekolah.  Terbatas pada 
+optimalisasi 
+media/informasi 
+umum, belum 
+membangun 
+ekosistem sistem 
+digital 
+terintegrasi 
+berbasis PWA.  Menanga
+ni 
+permasala
+han nyata 
+terkait 
+optimalis
+asi 
+pengelola
+an media 
+dan 
+penyebara
+n 
+informasi 
+dalam 
+organisasi 
+Pramuka 
+sekolah.  Hanya berfokus 
+pada manajemen 
+media 
+komunikasi 
+umum, 
+sedangkan 
+penelitian ini 
+membangun 
+arsite ktur sistem 
+digital PWA 
+yang terintegrasi.  
+ 
+C. Kerangka  Berpikir  
+Alur kerangka pikir penelitian ini bertolak dari identifikasi kondisi awal 
+operasional Ambalan SMAN 2 Maros pada Latar Belakang, kemudian dilanjutkan 
+dengan rencana tahapan pengembangan sistem melalui observasi lanjutan, 
+wawancara, dan kajian pustaka.  
+Sintesis dari kondisi awal lapangan dan kajian pustaka merumuskan 
+persoalan utama berupa inefisiensi operasional di Ambalan SMAN 2 Maros akibat 
+pencatatan administrasi, presensi latihan, dan pengu jian SKU/SKK yang masih 
+dominan berbasis kertas ( paper -based ). Dampaknya meliputi keterlambatan 
+rekapitulasi data, duplikasi pencatatan, risiko kerusakan atau kehilangan dokumen 
+arsip fisik, serta terbatasnya aksesibilitas data secara real-time. Untuk menj awab 
+persoalan tersebut, solusi yang dirancang adalah pengembangan Sistem Digital 
+Kepramukaan berbasis PWA dengan alur kerja lima tahapan Model Waterfall . Pada 
+tahap pertama ( Requirements Analysis ), perumusan kebutuhan fungsional dan 
+nonfungsional serta pe metaan hak akses pengguna (Admin, Pembina, Pengurus, 
+
+=== PAGE 25 ===
+17 
+ 
+ 
+ Anggota, dan Alumni) dilakukan berdasarkan kondisi awal tersebut. Tahap kedua 
+(System Design ) menerjemahkan kebutuhan ke dalam perancangan arsitektur PWA, 
+pemodelan sistem ( Use Case Diagram , Flowchart , dan Entity Relationship 
+Diagram /ERD), serta rancangan awal antarmuka ( wireframe /mockup ). Tahap 
+ketiga ( Implementation ) mengonversi rancangan ke dalam kode program, termasuk 
+mengintegrasikan komponen PWA ( Service Worker , Cache Storage , dan 
+penyimpanan lokal) untuk mendukung mekanisme offline -first. Tahap keempat 
+(Integration & Testing ) menguji keandalan fungsionalitas dan keamanan melalui 
+Black Box Testing  serta mengevaluasi kualitas perangkat lunak berdasarkan 
+ISO/IEC 25010:2023 ( Func tional Suitability , Usability , dan Security ) dan validasi 
+sesuai peran responden. Tahap kelima ( Operation & Maintenance ) menerapkan 
+sistem pada uji coba terbatas di Ambalan SMAN 2 Maros guna mengevaluasi 
+efisiensi waktu operasional ( pre-test vs. post-test, dengan sasaran capaian efisiensi 
+pada kategori tinggi/sangat efisien sesuai kriteria interval PEW) beserta uji 
+statistiknya serta melakukan pemeliharaan pasca -penerapan.  
+Melalui rangkaian proses tersebut, hasil akhir ( expected result ) yang 
+diharapkan dari  penelitian ini adalah terwujudnya ekosistem digital kepramukaan 
+berbasis PWA pada modul inti operasional yang bersifat lintas perangkat, 
+terintegrasi, mendukung akses offline -first, dan mampu mereduksi inefisiensi 
+operasional di Ambalan SMAN 2 Maros secar a terukur.  
+Di bawah ini merupakan visualisasi kerangka pikir menggunakan diagram 
+alur pad a gambar 2.1:  
+
+=== PAGE 26 ===
+18 
+ 
+ 
+  
+ 
+Gambar 2. 1 Alur Kerangka berpikir  
+Catatan: Modul pendukung di luar modul inti (seperti pendataan inventaris/logistik) tetap 
+diakomodasi dalam kerangka ekosistem dan/atau pengembangan lanjutan, 
+sementara pengujian utama difokuskan pada modul inti operasional Ambalan.  
+  
+
+
+=== PAGE 27 ===
+ 
+19 
+ BAB III  
+METODE PENELITIAN  
+A. Jenis  Penelitian  
+Peneliti an ini menggunakan pendekatan Research and Development  (R&D) 
+yang difokuskan untuk merancang serta mengembangkan Progressive Web App 
+(PWA) Ekosistem Digital Kepramukaan Ambalan SMAN 2 Maros. Pengembangan 
+sistem ini ditujukan untuk memangkas alur kerja administrasi dan meningkatkan 
+efisiensi operasional organi sasi (Petcharat & Sutthirak, 2024), sekaligus mengatasi 
+keterlambatan evaluasi serta ketidaklengkapan data yang kerap dipicu oleh 
+pencatatan manual (Yuricha & Phan, 2024). Selain menghasilkan produk, 
+penelitian ini juga menguji kelayakan dan efektivitas PW A secara terpadu demi 
+menghadirkan tata kelola organisasi yang rapi, efisien, serta transparan (Herdiyanto 
+& Lukman, 2022; Budisantoso et al., 2025).  
+ 
+B. Waktu  dan Tempat  Penelitian  
+1. Waktu  Penelitian:  Penelitian ini dilaksanakan pada semester G enap  Tahun 
+Ajaran 2026/2027.  
+2. Lokasi  Penelitian:  Penelitian dilaksanakan di Ambalan SMAN 2 Maros , 
+Kabupaten Maros , Sulawesi Selatan.  
+ 
+C. Desain  Penelitian  
+Desain penelitian ini menggunakan model pengembangan Waterfal l dalam 
+kerangka Software Development Life Cycle  (SDLC) yang mengondisikan alur kerja 
+sekuensial berurutan dengan disiplin tahapan yang jelas, terdiri atas lima tahap 
+utama (Herawati et al., 2021; Pargaonkar, 2023; Saravanos & Curinga, 2023). 
+Tahap pertama, Requirements Analysis  (Analisis Kebutuhan), ak an dilaksanakan 
+untuk merumuskan kebutuhan sistem secara rinci berdasarkan kondisi awal yang 
+telah diuraikan pada Latar Belakang, meliputi pendalaman alur kerja operasional 
+Ambalan SMAN 2 Maros melalui observasi dan wawancara lanjutan, pembatasan 
+
+=== PAGE 28 ===
+20 
+ 
+ 
+ ruang lin gkup modul inti, pemetaan hak akses berbasis peran ( Role-Based Access 
+Control /RBAC), serta perumusan spesifikasi arsitektur offline -first (Agustina & 
+Gunanto, 2025; Herawati et al., 2021; Ziky et al., 2025). Tahap kedua, System 
+Design  (Perancangan Sistem),  meliputi pemodelan sistem melalui Use Case 
+Diagram , Flowchart , dan Entity Relationship Diagram  (ERD), penyusunan 
+rancangan awal antarmuka ( wireframe /mockup ), serta perancangan mekanisme 
+PWA ( Service Worker , Cache Storage , dan penyimpanan lokal). Tahap ket iga, 
+Implementation  (Pengimplementasian/Pengodean), berfokus pada pembangunan 
+sistem web berbasis PWA, penerapan aturan RBAC dan sinkronisasi data offline -
+online , serta pengujian awal per komponen/modul.  Tahap keempat, Integration & 
+Testing  (Integrasi dan Pengujian Sistem), mencakup penyatuan seluruh modul, 
+pengujian fungsional dan keamanan melalui Black Box Testing , evaluasi kualitas 
+perangkat lunak berdasarkan ISO/IEC 25010:2023 (aspek Functional Suitability , 
+Usability , dan Security ), serta validasi ahli dan pengguna sesuai perannya masing -
+masing. Tahap kelima, Operation & Maintenance  (Penerapan, Evaluasi, dan 
+Pemeliharaan), meliputi penerapan sistem pada lingkungan penggunaan, pengujian 
+terbatas di Ambalan SMAN 2 Maros, pengukuran efisiensi waktu operasio nal (pre-
+test dan post-test) beserta uji statistiknya, serta pemeliharaan dan penyempurnaan 
+sistem.  
+Pemilihan model Waterfall  didasarkan pada pertimbangan bahwa 
+kebutuhan tata kelola dan alur pembinaan di Ambalan SMAN 2 Maros dapat 
+dipetakan secara terstru ktur sejak awal, sehingga pendekatan linear tepat diterapkan 
+ketika cakupan dan spesifikasi sistem dapat dirumuskan secara eksplisit 
+(Pargaonkar, 2023; Saravanos & Curinga, 2023). Selain itu, tata kelola tahapan 
+yang berurutan, dokumentasi yang tertib, dan  kejelasan alur evaluasi pada tiap fase 
+mendukung pengembangan modul PWA yang terarah tanpa pergeseran ruang 
+lingkup yang tidak terkendali, dengan seluruh visualisasi antarmuka pada tahap 
+proposal diposisikan sebagai rancangan awal ( wireframe /mockup ) (Muja hidin et 
+al., 2026; Pargaonkar, 2023; Rokimin & Ubaedullah, 2025; Saravanos & Curinga, 
+2023).  
+ 
+
+=== PAGE 29 ===
+21 
+ 
+ 
+ D. Subjek Penelitian  
+Subjek dan partisipan dalam penelitian ini mencakup seluruh elemen 
+pengelola serta anggota aktif Ambalan SMAN 2 Maros dengan total populasi 
+keanggotaan sebanyak 75 orang (terdiri atas 20 pengurus dan 55 anggota aktif, di 
+luar tim validator ahli), yang terbagi ke dalam beberapa kelompok peran 
+sebagaimana disajikan pada Tabel 3.1 berikut:  
+Tabel 3. 1 Tabel Subjek Penelitian  
+No. Kelompok 
+Peran  Jumlah  Komposisi / 
+Rincian  Peran dalam Penelitian 
+& Evaluasi  
+1 Ahli 
+Validasi 
+(Expert 
+Judgment ) 4 Orang  2 Ahli 
+Media/Sistem 
+(Dosen/Praktisi 
+RPL & SI); 2 Ahli 
+Materi 
+Kepramukaan 
+(Pembina 
+Berpengalaman)  Validasi kelayakan 
+sistem/media, kesesuaian 
+materi kepramukaan, serta 
+Black Box Testing  & 
+Security  
+2 Pembina 
+Pramuka  2 Orang  Pembina Pramuka 
+Ambalan SMAN 2 
+Maros  Verifikator poin 
+SKU/SKK, pemantau 
+keaktifan, serta evaluator 
+usability  peran pembina  
+3 Pengurus 
+Ambalan  20 
+Orang  Pengurus Ambalan 
+(Kelas 12)  Operator/administrator 
+sistem; partisipan 
+pengukuran waktu pre-test 
+& post-test serta evaluasi 
+usability  
+4 Anggota 
+Aktif 
+Pramuka 
+Penegak  55 
+Orang  Kelas 10: 33 orang; 
+Kelas 11: 20 orang; 
+Kelas 12 (Non -
+Pengurus): 2 orang  Pengguna umum untuk 
+pengujian usability  modul 
+mandiri (presensi QR, 
+progres SKU/SKK, dan 
+riwayat kegiatan)  
+Total Populasi 
+Keanggotaan  75 
+Orang  Pengurus 20 orang 
++ Anggota Aktif 55 
+orang (di luar 4 
+Ahli Validasi)  Sasaran evaluasi sistem 
+dan efisiensi operasional 
+Ambalan  
+ 
+
+=== PAGE 30 ===
+22 
+ 
+ 
+ E. Teknik  Pengumpulan  Data 
+Pengumpulan data dalam penelitian ini dilakukan melalui kombinasi 
+beberapa teknik agar menghasilkan data yang akurat, terukur, dan dapat 
+dipertanggungjawabkan. Adapun empat teknik utama yang digunakan meliputi 
+observasi, wawancara, angket ( kuesioner ), dan dokumentasi.  
+ 
+1. Observasi  
+Observasi dilakukan secara langsung di Ambalan SMAN 2 Maros  untuk 
+mengamati alur kerja operasional manual. Pengamatan ini bertujuan mengukur 
+indikator inefisiensi sebelum ( pre-test) dan sesudah ( post-test) penggunaan PWA, 
+meliputi durasi rekapitulasi presensi bulanan, kecepatan pemrosesan SKU, serta 
+potensi kesala han/kehilangan data fisik.  
+ 
+2. Wawancara  
+Wawancara terstruktur dilakukan dengan Pembina Pramuka dan Pengurus 
+Ambalan (Pradana/Kerani). Teknik ini digunakan untuk menggali kendala 
+operasional pencatatan manual, mengumpulkan kebutuhan fungsional sistem, serta 
+mendapatkan tanggapan kualitatif mengenai dampak implementasi sistem.  
+ 
+3. Angket  (kuesioner)  
+Angket digunakan sebagai instrumen utama untuk mengumpulkan data 
+kuantitatif terkait tingkat kelayakan produk dan persepsi pengguna, yang diukur 
+menggunakan Skala Likert 1 –5 melalui dua kategori terstruktur: Lembar Validasi 
+Ahli (Media dan Materi) untuk memperoleh penilaian objektif tim pakar terhadap 
+arsitektur sistem, UI/UX, dan substansi tata kelola Ambalan sebelum uji coba, serta 
+Angket Respon Pengguna yang meni lai keandalan sistem dari sudut pandang 
+Pengurus, Pembina, maupun Anggota Penegak mencakup aspek kemudahan 
+penggunaan ( usability ), aksesibilitas, dan kepuasan operasional.  
+ 
+
+=== PAGE 31 ===
+23 
+ 
+ 
+ 4. Dokumentasi  
+Pengumpulan data melalui dokumentasi dilakukan dengan 
+menginventarisasi dokumen resmi kepramukaan dan arsip internal ambalan, 
+mencakup Petunjuk Penyelenggaraan Gerakan Pramuka, buku panduan Syarat 
+Kecakapan Umum/Khusus (SKU/SKK), serta berkas administrasi terkait. 
+Dokumentasi teknis mengenai standar pengembangan Progressive Web App  
+(PWA) juga dihimpun sebagai landasan dalam menyesuaikan kebutuhan sistem 
+dengan tata kelola organisasi.  
+ 
+F. Instrumen dan Perangkat Penelitian  
+Instrumen penelitian merupakan perangk at yang dirancang untuk 
+menghimpun data secara sistematis, objektif, dan terukur guna mendukung 
+pengembangan serta evaluasi produk (Abuhassna et al., 2024). Dalam penelitian 
+Research and Development  (R&D) ini, instrumen disusun untuk mengevaluasi 
+Sistem Di gital Kepramukaan berbasis Progressive Web App  (PWA) bagi Ambalan 
+SMAN 2 Maros dengan mengacu pada standar kualitas perangkat lunak terbaru 
+ISO/IEC 25010:2023, pendekatan pengujian Black Box Testing, penilaian aspek 
+Keamanan ( Security ), substansi tata kelo la kepramukaan Penegak, serta 
+pengukuran efisiensi waktu operasional ( pre-test dan post-test) (Petcharat & 
+Sutthirak, 2024).  
+ 
+1. Instrumen pengujian kelayakan sistem  
+Penilaian tidak disamaratakan untuk seluruh responden, melainkan 
+disesuaikan dengan tugas, kewenangan, dan kebutuhan masing -masing kelompok 
+peran di Ambalan SMAN 2 Maros sebagaimana dirangkum pada Tabel 3.2 berikut:  
+Tabel 3. 2 Kisi-Kisi Instrumen Penilaian Spesifik per Kelompok Responden  
+No. Kelompok  
+Responden  Fokus  & Indikator  Penilaian  
+Spesifik  Instrumen  / 
+Skala  
+1 Ahli Media  / 
+Sistem  (PWA)  Kelayakan  arsitektur  PWA  (Service  
+Worker , Cache  Storage , Lembar  Black  
+Box (Guttman  
+
+=== PAGE 32 ===
+24 
+ 
+ 
+ No. Kelompok  
+Responden  Fokus  & Indikator  Penilaian  
+Spesifik  Instrumen  / 
+Skala  
+penyimpanan  lokal),  ketepatan  
+Black  Box Testing  seluruh  skenario  
+input -output,  performa  pemuatan,  
+sinkronisasi  offline -online , serta  
+keamanan  sistem  (RBAC , 
+perlindungan  sesi, validasi  input)  0–1) & 
+Validasi  
+(Likert  1–5) 
+2 Ahli Materi  
+Kepramukaan  Kesesuaian  alur administrasi  
+dengan  ketentuan  kepramukaan  
+Penegak,  ketepatan  struktur  dan 
+verifikasi  bertingkat  SKU/SKK,  
+serta  ketepatan  istilah/tata  kelola  
+organisasi  Ambalan  Lembar  
+Validasi  Ahli 
+(Likert  1–5) 
+3 Pengurus  Ambalan  
+(Admin/Operator)  Kemudahan  pengelolaan  data 
+anggota  dan sesi presensi,  
+kecepatan  rekapitulasi  serta  ekspor  
+laporan,  keandalan  pencatatan  saat 
+jaringan  tidak  stabil,  serta  
+pencatatan  durasi  kerja  (pre-test & 
+post-test) Angket  
+Usability  
+(Likert  1–5) 
+& Lembar  
+Waktu  
+4 Pembina  Pramuka  
+(Verifikator)  Kemudahan  pemantauan  
+rekapitulasi  keaktifan  anggota,  
+kepraktisan  peninjauan  dan 
+persetujuan/verifikasi  capaian  
+SKU/SKK,  serta  kejelasan  laporan  
+supervisi  Angket  
+Usability  
+(Likert  1–5) 
+5 Anggota  Aktif  
+Penegak  
+(Pengguna  Umum)  Kemudahan  pemahaman  navigasi  
+(learnability ), kepraktisan  presensi  
+mandiri  dan pemantauan  progres  
+SKU/SKK,  kenyamanan  tampilan  
+layar,  serta  kejelasan  pesan/proteksi  
+kesalahan  (user error  protection ) Angket  
+Usability  
+(Likert  1–5) 
+ 
+2. Instrumen pengujian kualitas perangkat lunak (ISO/IEC 25010:2023, 
+black box testing, & security)  
+Pengujian kualitas perangkat lunak mengacu pada ISO/IEC 25010:2023 
+dengan memanfaatkan Black Box Testing untuk menguji kesesuaian masukan 
+(input ) dan keluaran ( output ) berdasarkan spesifikasi fungsi tanpa bergantung pada 
+pembacaan kode internal, serta menambahkan penilaian aspek Keamanan 
+(Security ). Skala Guttman (0 –1) digunakan untuk pengujian Black Box  (0 = Tidak 

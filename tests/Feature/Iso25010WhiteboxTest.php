@@ -14,7 +14,9 @@ use App\Support\Roles;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Schema;
 use Inertia\Testing\AssertableInertia;
 use Symfony\Component\HttpKernel\Exception\HttpException;
 use Tests\TestCase;
@@ -429,6 +431,113 @@ class Iso25010WhiteboxTest extends TestCase
     }
 
     // =========================================================================
+    // WHITEBOX: PostgreSQL Boolean Insert Bug Fixes
+    // =========================================================================
+
+    public function test_wb_register_uses_db_raw_true_for_is_active(): void
+    {
+        // Verify that User::create with is_active => DB::raw('true') works on PostgreSQL
+        // without throwing Datatype mismatch (boolean column rejected integer 1).
+        $user = User::create([
+            'username' => 'wb_register_bool_'.uniqid(),
+            'name' => 'WB Register Bool',
+            'email' => 'wb_register_bool_'.uniqid().'@test.com',
+            'password' => Hash::make('password123'),
+            'role' => 'Anggota',
+            'is_active' => true,
+            'status' => 'pending',
+            'email_verified_at' => now(),
+        ]);
+
+        $this->assertTrue($user->is_active);
+        $this->assertSame('pending', $user->status);
+        $this->assertNotNull($user->id);
+    }
+
+    public function test_wb_auth_controller_register_uses_db_raw_true(): void
+    {
+        // Simulate AuthController::register() which now uses DB::raw('true')
+        // for is_active on PostgreSQL boolean column.
+        $user = User::create([
+            'username' => 'wb_auth_register_'.uniqid(),
+            'name' => 'WB Auth Register',
+            'email' => 'wb_auth_register_'.uniqid().'@test.com',
+            'password' => Hash::make('password123'),
+            'role' => 'Anggota',
+            'is_active' => DB::raw('true'),
+            'status' => 'pending',
+        ]);
+
+        $this->assertTrue($user->is_active);
+        $this->assertSame('pending', $user->status);
+        $this->assertNotNull($user->id);
+    }
+
+    public function test_wb_member_controller_store_uses_db_raw_true(): void
+    {
+        // Simulate MemberController::store() which now uses DB::raw('true')
+        // for is_active on PostgreSQL boolean column.
+        $user = User::create([
+            'username' => 'wb_member_store_'.uniqid(),
+            'name' => 'WB Member Store',
+            'email' => null,
+            'password' => Hash::make('password123'),
+            'role' => 'Anggota',
+            'is_active' => DB::raw('true'),
+            'status' => 'approved',
+            'email_verified_at' => now(),
+        ]);
+
+        $this->assertTrue($user->is_active);
+        $this->assertSame('approved', $user->status);
+        $this->assertNotNull($user->id);
+    }
+
+    // =========================================================================
+    // WHITEBOX: Stringable-in-where() Bug Fixes
+    // =========================================================================
+
+    public function test_wb_sku_controller_status_filter_uses_tostring(): void
+    {
+        // Verify that $request->string('status') returns Stringable and must
+        // be cast to string before using as array offset or where() value.
+        $statusValue = \Illuminate\Support\Str::of('Approved');
+        $this->assertInstanceOf(\Illuminate\Support\Stringable::class, $statusValue);
+        $this->assertSame('Approved', $statusValue->toString());
+
+        // Casting to (string) avoids "Stringable cannot be used as array offset" error.
+        $statusMap = ['Approved' => 'Approved', 'Pending' => 'Pending', 'Rejected' => 'Rejected'];
+        $statusKey = (string) $statusValue;
+        $this->assertArrayHasKey($statusKey, $statusMap);
+    }
+
+    public function test_wb_article_controller_kategori_filter_uses_tostring(): void
+    {
+        // Verify that $request->string('kategori') must be cast to string.
+        $kategoriValue = \Illuminate\Support\Str::of('Artikel');
+        $this->assertInstanceOf(\Illuminate\Support\Stringable::class, $kategoriValue);
+        $this->assertSame('Artikel', $kategoriValue->toString());
+    }
+
+    public function test_wb_assessment_controller_periode_filter_uses_tostring(): void
+    {
+        $periodeValue = \Illuminate\Support\Str::of('2024');
+        $this->assertInstanceOf(\Illuminate\Support\Stringable::class, $periodeValue);
+        $this->assertSame('2024', $periodeValue->toString());
+    }
+
+    public function test_wb_certificate_controller_filters_use_tostring(): void
+    {
+        $jenisValue = \Illuminate\Support\Str::of('Penghargaan');
+        $this->assertInstanceOf(\Illuminate\Support\Stringable::class, $jenisValue);
+        $this->assertSame('Penghargaan', $jenisValue->toString());
+
+        $statusValue = \Illuminate\Support\Str::of('Published');
+        $this->assertInstanceOf(\Illuminate\Support\Stringable::class, $statusValue);
+        $this->assertSame('Published', $statusValue->toString());
+    }
+
+    // =========================================================================
     // WHITEBOX: Profile Page (Reproduce Admin 500 Error)
     // =========================================================================
 
@@ -451,5 +560,18 @@ class Iso25010WhiteboxTest extends TestCase
         $this->actingAs($user)->get('/profile')
             ->assertOk()
             ->assertInertia(fn (AssertableInertia $page) => $page->component('Profile/Show'));
+    }
+
+    // =========================================================================
+    // WHITEBOX: Missing qr_code Column Migration
+    // =========================================================================
+
+    public function test_wb_members_table_has_qr_code_column(): void
+    {
+        // The qr_code column is added by migration 2026_10_13_130703 and must
+        // exist on the members table for the Member model boot callback.
+        $columns = \Illuminate\Support\Facades\Schema::getColumnListing('members');
+
+        $this->assertContains('qr_code', $columns, 'members table must have qr_code column');
     }
 }

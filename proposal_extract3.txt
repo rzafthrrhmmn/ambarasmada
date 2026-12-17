@@ -1,0 +1,244 @@
+=== PAGE 44 ===
+36 
+ 
+ 
+  
+ 
+Gambar 3. 5 Wireframe UI/UX Sistem Digital Kepramuk aan 
+Catatan: Tampilan wireframe merupakan rancangan awal antarmuka 
+(mockup/placeholder) pada tahap proposal; angka statistik (seperti 
+jumlah anggota/kegiatan), nama contoh, maupun menu pendukung 
+pada tampilan tersebut bersifat ilustrasi desain dan akan dis esuaikan 
+dengan kebutuhan final serta fokus modul inti pada tahap System 
+Design.  
+ 
+3. Implementation  (pengimplementasian/ pengodean)  
+a. Konstruksi perangkat lunak  
+Pembangunan PWA dilakukan menggunakan basis kode web modern, 
+konfigurasi Service Worker  untuk penanganan jaringan dan sinkronisasi latar 
+belakang, modul presensi QR Code, serta modul verifikasi bertingkat SKU/SKK 
+(Pantelakis et al., 2021; Petcharat & Sutth irak, 2024).  
+b. Pengujian unit (unit testing ) 
+Pengujian terpisah dilakukan pada setiap komponen kode program untuk 
+memastikan seluruh logika fungsi berjalan dengan benar sebelum disatukan 
+(Pargaonkar, 2023).  
+ 
+
+
+=== PAGE 45 ===
+37 
+ 
+ 
+  
+4. Integration & testing  (integrasi dan pengujian sistem)  
+a. Integrasi modul  terpadu  dan p engujian fungsional ( black box testing ) 
+Seluruh modul inti operasional (manajemen keanggotaan, presensi QR, 
+verifikasi SKU/SKK, pelaporan, serta caching offline ) digabungkan ke dalam satu 
+ekosistem sistem digital PWA yang terintegrasi (Nugroho et al., 2023; Sriyani et 
+al., 2022). Pengujian keand alan fungsionalitas dan keamanan dilaksanakan melalui 
+Black Box Testing  untuk memastikan bahwa seluruh masukan ( input ) menghasilkan 
+keluaran ( output ) yang sesuai spesifikasi tanpa kesalahan logika, sekaligus menguji 
+mekanisme pembatasan hak akses berbasis peran ( Role-Based Access 
+Control /RBAC), validasi masukan, dan keandalan sinkronisasi data otomatis saat 
+perangkat terhubung kembali ke jaringan (Abdillah et al., 2023; Aurelius, 2026; 
+Herdiyanto & Lukman, 2022; Pantelakis et al., 2021). Selain itu, evaluas i kualitas 
+perangkat lunak dilakukan mengacu pada standar ISO/IEC 25010:2023 pada 
+karakteristik Functional Suitability , Usability , dan Security  guna menjamin 
+kelengkapan fungsi, kemudahan penggunaan, keamanan akses dan data, serta 
+keandalan antarmuka aplik asi pada kondisi offline -first (Abdillah et al., 2023; 
+Aurelius, 2026; Petcharat & Sutthirak, 2024; Solihin et al., 2024).  
+ 
+b. Validasi ahli & pengujian pengguna  
+Validasi kelayakan sistem dilakukan oleh para ahli ( expert judgment , 
+meliputi ahli media/sistem dan ahli materi kepramukaan) serta diikuti penyebaran 
+angket evaluasi pengguna yang disesuaikan dengan peran masing -masing 
+responden  yakni Pembina, Pengurus, dan Anggota  untuk mengukur tingkat 
+kemudahan penggunaan ( usability ), kesesuaian alur kerja, dan kepuasan 
+operasional aplikasi (Petcharat & Sutthirak, 2024; Solihin et al., 2024).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 46 ===
+38 
+ 
+ 
+ 5. Operation & maintenance  (penerapan, evaluasi, dan pemeliharaan)  
+a. Deployment  & sosialisasi  
+Penerapan PWA pada lingkungan penggunaan ( hosting ) dilakukan dalam 
+rangka uji coba terbatas sehingga sistem dapat langsung dipasang dan diakses pada 
+perangkat seluler maupun desktop pengurus, pembina, dan anggota Ambalan 
+SMAN 2 Maros tanpa prosedur toko aplikasi yang rumit (Cherukuri, 2024; 
+Petcharat & Sut thirak, 2024).  
+ 
+b. Evaluasi kuantitatif reduksi inefisiensi  
+Pengukuran dan analisis besaran pemangkasan waktu operasional ( time 
+savings ) serta peningkatan efisiensi rekapitulasi data dilakukan dengan 
+membandingkan kondisi sebelum ( pre-test) dan sesudah ( post-test) penggunaan 
+PWA melalui perhitungan Persentase Efisiensi Waktu (PEW) (Anbumani et al., 
+2026; Jhaveri et al., 2026). Data hasil pengukuran pre-test dan post-test tersebut 
+selanjutnya dianalisis menggunakan uji statistik diawali dengan uji normalit as 
+Shapiro -Wilk serta dilanjutkan dengan Paired Sample t -Test atau Wilcoxon Signed -
+Rank Test  untuk menguji signifikansi perbedaan efisiensi waktu operasional secara 
+ilmiah.  
+ 
+c. Pemeliharaan sistem ( maintenance ) 
+Pembaruan versi dilakukan secara terpusat ( autom ated version 
+synchronization ) untuk pemeliharaan rutin, perbaikan bug, serta optimasi performa 
+caching  tanpa memerlukan intervensi manual dari pengguna (Petcharat & 
+Sutthirak, 2024).  
+ 
+ 
+
+=== PAGE 47 ===
+39 
+ 
+ 
+ JADWAL PENELITIAN  
+Jadwal Kegiatan Setiap Bulan Tahun 202 7 
+No Kegiatan  Bulan  
+1 Bulan  
+2 Bulan  
+3 Bulan  
+4 Tempat  
+1 Tahap  Analisis  
+Kebutuhan  (Analysis )     
+UPT. SMAN 
+2 Maros  
+2 Tahap  Perancangan  
+Sistem  (Design )     
+Universitas 
+Negeri 
+Makassar  
+3 Tahap  Pengembangan  
+& Validasi  
+(Development )     
+Universitas 
+Negeri 
+Makassar  
+4 Tahap  Uji Coba  
+Lapangan  
+(Implementation )     
+UPT. SMAN 
+2 Maros  
+5 Tahap  Evaluasi  & 
+Penyusunan  Laporan  
+(Evaluation )     
+Universitas 
+Negeri 
+Makassar  
+ 
+  
+  
+
+=== PAGE 48 ===
+40 
+ 
+ 
+ RENCANA BIAYA PENELITIAN  
+Tabel Rencana Biaya Penelitian  
+No Jenis  Pengeluaran  Biaya  yang  Diusulkan  
+(Rp)  
+1 Biaya  Operasional  & Pengumpulan  Data  
+Lapangan  Rp 750.000  
+2 Biaya  Infrastruktur  Server,  Domain,  & API 
+Service  Rp 500.000  
+3 Biaya  Pengadaan  Instrumen  & Bahan  
+Penelitian  Rp 400.000  
+4 Biaya  Penggandaan  & Penyusunan  Laporan  
+Penelitian  Rp 600.000  
+Total  Rp 2.250.000  
+ 
+
+=== PAGE 49 ===
+ 
+41 
+ DAFTAR PUSTAKA  
+Abdillah, M. T., Kurniastuti, I., Susanto, F. A., & Yudianto, F. (2023). 
+Implementasi Black Box Testing dan Usability Testing pada Website Sekolah 
+MI Miftahul Ulum Warugunung Surabaya. Journal of Computer Science and 
+Visual Communication Design , 8(1). 
+https://doi.or g/10.55732/jikdiskomvis.v8i1.897   
+Abdullah, N. K. (2024). The Reality Of The Scout Activity Management In Iraqi 
+Universities From The Point Of View. Mustansiriyah Journal of Sports 
+Science , 5(3), 218 –227. https://doi.org/10.62540/mjss.2023.3.5.21   
+Abuhassna, H., Alnawajha, S., Awae, F., Adnan, M. A. B. M., & Edwards, B. I. 
+(2024). Synthesizing technology integration within the Addie model for 
+instructional design: A comprehensive systematic literatur e review. Journal of 
+Autonomous Intelligence . https://doi.org/10.32629/jai.v7i5.1546   
+Afriansyah, R. (2023). Sistem Informasi Manajemen UKM dan ORMAWA di 
+Polman Negeri Babel. Jurnal Inovasi Teknologi Terapan , 1(1). 
+https://doi.org/10.33504/jitt.v1i1.8   
+Agarwaal, N. (2024). A Research Paper on: AI/ML -Based Data Duplication Alert 
+System. International Journal for Research in Applied Science and 
+Engineering Technology . https://doi.org/10.22214/ijraset.2024.65954   
+Agustiawan, A. (2026). Persepsi dan Minat Pramuka terhadap Integrasi Sustainable 
+Development Goals dalam Kegiatan Kepramukaan. MENDIDIK: Jurnal 
+Kajian Pendidikan Dan Pengajaran . 
+https://doi.org/10.30653/003.2026121.474   
+Agustina, R., & Gunanto, S. (2025). Design and Implementation of a Web -Based 
+Extracurricular Management System at SMP Negeri 04 Kotabumi. Smart 
+Techno (Smart Technology, Informatics and Tech nopreneurship) , 8(1). 
+https://doi.org/10.59356/smart -techno.v8i1.172   
+Aldi, F. (2022). Web -Based New Student Admission Information System Using 
+Waterfall Method. Sinkron , 7(1). https://doi.org/ 10.33395/sinkron.v7i1.11242  
+Alfian. (2024). Sistem layanan monitoring kegiatan akademik sekolah dengan 
+menggunakan Progressive Web Apps. INSYPRO (Journal of Informatics 
+Engineering and Information Systems) , 9(1). 
+https://doi.org/10.24252/insypro.v9i1.50383   
+Anbumani, P., Kumar, K. S., T, N., M, N., J, N. K., & Ak, V. (2026). Automated 
+Attendance Processing and Dashboard System with Real -Time WhatsApp 
+Reporting Analytics. International Journal on Sc ience and Technology . 
+https://doi.org/10.71097/ijsat.v17.i1.10693   
+Andhita, P. R., Suminar, R., & Vianka, M. N. (2022). Optimalisasi Pengelolaan 
+Media Informasi Di Organisasi Pramuka Man 2 Banyuma s. Jurdimas (Jurnal 
+
+=== PAGE 50 ===
+42 
+ 
+ 
+ Pengabdian Kepada Masyarakat) Royal . 
+https://doi.org/10.33330/jurdimas.v5i3.1615   
+Andika, I., Purnama, T., Winata, Y. A., Silalahi, L. M., & Ajhari, A. A. (2026). 
+Cross -Platform Digital Attendance System for Optimization of Attendance 
+Management. Babbage Journal of Information System, Artificial 
+Intellingence, Education, Network . https://doi.org/10.66682/bajis -
+aiedunet.v1i1.11   
+Anjaya, W., & Tanwijaya, R. (2025). Design of a Web -Based Academic 
+Information System for Mestika Abadi School (Chong Ren School) Using the 
+Waterfall  Method. Journal of Artificial Intelligence and Engineering 
+Applications (JAIEA) , 5(1). https://doi.org/10.59934/jaiea.v5i1.1603   
+Arifin, M. (2021). Upaya Pembentukan Karakter Peserta Didik Di Sekolah Melalui 
+Kegiatan Ekstakurikuler Pramuka. Dirasah: Jurnal Studi Ilmu Pemikiran 
+Islam , 1–15. https://doi.org/10.29062/dirasah.v4i 1.198   
+Aurelius, Z. F. J. (2026). EVALUASI KUALITAS PERANGKAT LUNAK 
+DENGAN METODE BLACK BOX TESTING DAN SYSTEM USABILITY 
+SCALE (SUS) PADA SIUBER UNIVERSITAS PALANGKA RAYA. Jurnal 
+Informatika Dan Teknik Elektro Terapan , 14(1). 
+https://doi.org/10.23960/jitet.v14i1.8386   
+Bachri, S. (2023). Developing GeoWeb Semeru based on Progressive Web App to 
+improve disaster awareness of elementary school students in Semeru Volcano 
+Area. Proceedings of ICSKSE 2023 . https://doi.org/10.2991/978 -2-38476 -
+168-5_27   
+Belarmino, P. G., & Dallilo, F. D. (2025). PLATAFORMA WEB PARA 
+DIVULGAÇÃO DO MOVIMENTO ESCOTEIRO. Revista Ft . 
+https://doi.org/10.69849/revistaft/fa10202511271801   
+Budisantoso, A. R., Irmawati, B., & Afwani, R. (2025). Front -End Dev elopment 
+and Data Fetching for Visualization of Mataram City Scout Data and 
+Activities. Journal of Computer Science and Informatics Engineering (J -
+Cosine) . https://doi.org/10.29303/jcosine.v9i2.674   
+Cherukuri, B. R. (2024). Progressive Web Apps (PWAs): Enhancing User 
+Experience through Modern Web Development. International Journal of 
+Science and Research (IJSR) . https://doi.org/10.21275/ms241022095359   
+Degen, K., Lutzens, R., Beschorner, P., & Lucke, U. (2025). Public education data 
+at the crossroads of public and private value creation: Orchestration tensions 
+and stakeholder visions in Germany’s emerging national digital education 
+ecosystem. Electronic Markets , 35. https://doi.org/10.1007/s12525 -024-
+00752 -w  
+E. (2025). College Management System. INTERNA TIONAL JOURNAL OF 
+SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT . 
+https://doi.org/10.55041/ijsrem48233   
